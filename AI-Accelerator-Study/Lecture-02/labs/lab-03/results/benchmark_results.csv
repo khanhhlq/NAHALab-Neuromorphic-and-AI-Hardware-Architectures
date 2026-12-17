@@ -1,0 +1,7 @@
+Metric,FP32,INT8
+Model Size (KiB),245.1142578,74.92675781
+Total Inference Time (s),0.3236366,0.4205444
+Average Inference Latency (ms/image),0.03236366,0.04205444
+Compression Ratio (×),,3.271384816
+Size Reduction (%),,69.43190556
+Speedup (×),,0.769565829

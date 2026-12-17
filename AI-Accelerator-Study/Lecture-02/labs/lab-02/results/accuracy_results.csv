@@ -1,0 +1,8 @@
+Metric,Value
+FP32 Accuracy (%),98.58
+INT8 Accuracy (%),98.58
+Accuracy Drop (pp),0.0
+Prediction Agreement (%),99.89
+Different predictions,11
+"FP32 correct, INT8 wrong",5
+"FP32 wrong, INT8 correct",5

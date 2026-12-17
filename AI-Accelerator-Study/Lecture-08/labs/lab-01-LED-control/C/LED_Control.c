@@ -10,29 +10,18 @@
 #include <signal.h>
 #include <time.h>
 
-#include "common/FPGA_Driver.c"
+#include "deviceTree/FPGA_Driver.c"
 
-/* 1. Cấu hình thanh ghi LED.
- * Base Address 0x40000000 được khai báo trong FPGA_Driver.c.
- * LED nằm tại slv_reg0, offset 0x00; địa chỉ vật lý = 0x40000000.
- * Chỉ 4 bit thấp của thanh ghi điều khiển 4 LED.
- */
-#define LED_OFFSET      0x00u
-#define LED_OFF         0x00u
-#define LED_ON          0x0Fu
-#define BLINK_MS        500L
+#define LED_OFF 0x00u
+#define LED_ON  0x0Fu
+#define BLINK_MS 500L
 
-/* 2. Ghi thanh ghi 32 bit đã được ánh xạ bởi mmap().
- * Offset tính theo byte; chia cho sizeof(U32) để lấy chỉ số thanh ghi.
- */
+/* slv_reg0: first 32-bit register in the UIO mapping. */
 static void led_write(U32 value)
 {
-    MY_IP_info.pio_32_mmap[LED_OFFSET / sizeof(U32)] = value;
+    MY_IP_info.pio_32_mmap[0] = value;
 }
 
-/* 3. Chế độ blink liên tục; Ctrl+C yêu cầu dừng vòng lặp.
- * Hàm xử lý tín hiệu chỉ đặt cờ, không truy cập phần cứng.
- */
 static volatile sig_atomic_t running = 1;
 
 static void stop_blink(int signal_number)
@@ -59,14 +48,11 @@ static int led_blink(void)
            BLINK_MS, BLINK_MS);
     fflush(stdout);
 
+    const struct timespec delay = {.tv_nsec = BLINK_MS * 1000000L};
+
     while (running) {
         led_write(value);
 
-        /* Chờ 500 ms trước khi đảo trạng thái LED. */
-        struct timespec delay = {
-            .tv_sec = BLINK_MS / 1000,
-            .tv_nsec = (BLINK_MS % 1000) * 1000000L
-        };
         if (nanosleep(&delay, NULL) == -1 && errno != EINTR) {
             perror("nanosleep");
             result = EXIT_FAILURE;
@@ -81,7 +67,6 @@ static int led_blink(void)
     return result;
 }
 
-/* 4. Chọn chế độ và kiểm tra dữ liệu trước khi mở UIO. */
 int main(int argc, char *argv[])
 {
     int blink = 0;
@@ -105,7 +90,6 @@ int main(int argc, char *argv[])
         return EXIT_FAILURE;
     }
 
-    /* Mở UIO, ánh xạ Custom IP rồi thực hiện chế độ đã chọn. */
     if (fpga_open() != 1) {
         fprintf(stderr, "Failed to open FPGA device.\n");
         return EXIT_FAILURE;
