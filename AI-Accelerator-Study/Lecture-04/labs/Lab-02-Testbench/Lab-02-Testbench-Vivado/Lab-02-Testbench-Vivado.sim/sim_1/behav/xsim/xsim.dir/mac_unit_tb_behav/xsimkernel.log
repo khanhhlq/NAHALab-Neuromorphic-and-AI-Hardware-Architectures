@@ -2,3 +2,6 @@ Running: xsim.dir/mac_unit_tb_behav/xsimk.exe -simmode gui -wdb mac_unit_tb_beha
 Design successfully loaded
 Design Loading Memory Usage: 19096 KB (Peak: 19096 KB)
 Design Loading CPU Usage: 108 ms
+Simulation completed
+Simulation Memory Usage: 20056 KB (Peak: 20056 KB)
+Simulation CPU Usage: 218 ms
