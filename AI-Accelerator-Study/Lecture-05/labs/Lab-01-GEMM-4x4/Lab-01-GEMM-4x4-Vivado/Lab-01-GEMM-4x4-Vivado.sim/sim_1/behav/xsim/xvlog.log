@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-01-GEMM-4x4/RTL/systolic_1_pe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module systolic_1_pe
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-01-GEMM-4x4/RTL/systolic_array_4x4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module systolic_array_4x4
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-01-GEMM-4x4/Testbench/tb_systolic_array_4x4.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_systolic_array_4x4

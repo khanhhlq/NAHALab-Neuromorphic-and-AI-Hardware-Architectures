@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_systolic_array_4x4_behav/xsimk.exe -simmode gui -wdb tb_systolic_array_4x4_behav.wdb -simrunnum 0 -socket 54612
+Design successfully loaded
+Design Loading Memory Usage: 19128 KB (Peak: 19128 KB)
+Design Loading CPU Usage: 92 ms

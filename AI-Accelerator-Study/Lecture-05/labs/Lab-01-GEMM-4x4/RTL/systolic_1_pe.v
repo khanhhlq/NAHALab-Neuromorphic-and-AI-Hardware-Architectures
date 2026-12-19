@@ -13,22 +13,21 @@ module systolic_1_pe (
     output reg  signed [7:0]  weight_out
 );
 
-    wire signed [15:0] product = act_in * weight_out;
-
-    // weight_out cung la thanh ghi giu trong so cua PE.
+    // Nap: dich weight xuong. Tinh: gui act sang phai, psum xuong duoi.
     always @(posedge clk) begin
         if (rst) begin
             weight_out <= 0;
             valid_out  <= 0;
             act_out    <= 0;
             psum_out   <= 0;
+        end else if (weight_load) begin
+            weight_out <= weight_in;
+            valid_out  <= 0;
         end else begin
-            valid_out <= valid_in && !weight_load;
-            if (weight_load)
-                weight_out <= weight_in;
-            else if (valid_in) begin
+            valid_out <= valid_in;
+            if (valid_in) begin
                 act_out  <= act_in;
-                psum_out <= psum_in + product;
+                psum_out <= psum_in + act_in * weight_out;
             end
         end
     end

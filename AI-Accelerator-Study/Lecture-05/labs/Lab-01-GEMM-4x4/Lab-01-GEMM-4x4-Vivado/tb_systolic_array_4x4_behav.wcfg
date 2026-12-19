@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_systolic_array_4x4_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_systolic_array_4x4" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="77.441 ns"></ZoomEndTime>
+      <Cursor1Time time="63.347 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="237"></NameColumnWidth>
+      <ValueColumnWidth column_width="107"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="12" />
+   <wvobject fp_name="/tb_systolic_array_4x4/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/weight_load" type="logic">
+      <obj_property name="ElementShortName">weight_load</obj_property>
+      <obj_property name="ObjectShortName">weight_load</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/valid_in" type="logic">
+      <obj_property name="ElementShortName">valid_in</obj_property>
+      <obj_property name="ObjectShortName">valid_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/weight_in" type="array">
+      <obj_property name="ElementShortName">weight_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">weight_in[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/act_in" type="array">
+      <obj_property name="ElementShortName">act_in[31:0]</obj_property>
+      <obj_property name="ObjectShortName">act_in[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/valid_out" type="array">
+      <obj_property name="ElementShortName">valid_out[3:0]</obj_property>
+      <obj_property name="ObjectShortName">valid_out[3:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/psum_out" type="array">
+      <obj_property name="ElementShortName">psum_out[127:0]</obj_property>
+      <obj_property name="ObjectShortName">psum_out[127:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/col0" type="array">
+      <obj_property name="ElementShortName">col0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">col0[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/col1" type="array">
+      <obj_property name="ElementShortName">col1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">col1[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/col2" type="array">
+      <obj_property name="ElementShortName">col2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">col2[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_systolic_array_4x4/col3" type="array">
+      <obj_property name="ElementShortName">col3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">col3[31:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+</wave_config>

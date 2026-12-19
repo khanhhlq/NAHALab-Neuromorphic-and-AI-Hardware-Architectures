@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+$finish called at time : 160 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-01-GEMM-4x4/Testbench/tb_systolic_array_4x4.v" Line 47
+The current simulation has finished. Please use 'restart' to begin a new simulation.
+$finish called at time : 160 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-01-GEMM-4x4/Testbench/tb_systolic_array_4x4.v" Line 47
