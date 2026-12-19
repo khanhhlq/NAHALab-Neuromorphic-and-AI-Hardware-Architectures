@@ -1,0 +1,7 @@
+0.7
+2020.2
+Jun 16 2026
+11:10:11
+D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-01-GEMM/Lab-01-GEMM-1-PE-Vivado/Lab-01-GEMM-1-PE-Vivado.sim/sim_1/behav/xsim/glbl.v,1773749341,verilog,,,,glbl,,,,,,,,
+D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-01-GEMM/RTL/systolic_1_pe.v,1797663971,verilog,,D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-01-GEMM/Testbench/tb_systolic_1_pe.v,,systolic_1_pe,,,C:/AMDDesignTools/2026.1/Vivado/data/rsb/busdef,,,,,
+D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-01-GEMM/Testbench/tb_systolic_1_pe.v,1797662232,verilog,,,,tb_systolic_1_pe,,,C:/AMDDesignTools/2026.1/Vivado/data/rsb/busdef,,,,,

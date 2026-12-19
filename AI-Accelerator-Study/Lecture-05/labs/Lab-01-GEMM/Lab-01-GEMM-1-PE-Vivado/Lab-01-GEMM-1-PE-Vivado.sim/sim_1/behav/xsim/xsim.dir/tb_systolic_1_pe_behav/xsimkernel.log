@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_systolic_1_pe_behav/xsimk.exe -simmode gui -wdb tb_systolic_1_pe_behav.wdb -simrunnum 0 -socket 53850
+Design successfully loaded
+Design Loading Memory Usage: 19068 KB (Peak: 19068 KB)
+Design Loading CPU Usage: 124 ms
+Simulation completed
+Simulation Memory Usage: 20028 KB (Peak: 20028 KB)
+Simulation CPU Usage: 249 ms
