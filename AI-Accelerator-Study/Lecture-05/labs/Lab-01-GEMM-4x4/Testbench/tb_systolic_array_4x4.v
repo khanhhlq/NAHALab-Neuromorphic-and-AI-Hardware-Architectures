@@ -14,31 +14,36 @@ module tb_systolic_array_4x4;
     );
     always #5 clk = ~clk;
 
+    // Viet tung hang theo thu tu cot 0, 1, 2, 3.
+    function [31:0] pack_row;
+        input [7:0] a, b, c, d;
+        pack_row = {d, c, b, a};
+    endfunction
+
     initial begin
-        // Nap B tu hang 3 den hang 0. Cot 0 o ben phai.
+        // Nap B tu duoi len.
         @(negedge clk);
         rst = 0;
         weight_load = 1;
-        weight_in = {8'd0, 8'd1, 8'd2, 8'd4};
-        @(negedge clk); weight_in = {8'd1, 8'd0, 8'd1, 8'd3};
-        @(negedge clk); weight_in = {8'd1, 8'd0, 8'd1, 8'd2};
-        @(negedge clk); weight_in = {8'd0, 8'd1, 8'd2, 8'd1};
+        weight_in = pack_row(4, 2, 1, 0);
+        @(negedge clk); weight_in = pack_row(3, 1, 0, 1);
+        @(negedge clk); weight_in = pack_row(2, 1, 0, 1);
+        @(negedge clk); weight_in = pack_row(1, 2, 1, 0);
 
-        // Moi chu ky cap mot hang A. Mang tu can tre.
+        // Cap A tu tren xuong.
         @(negedge clk);
         weight_load = 0;
         weight_in = 0;
         valid_in = 1;
-        act_in = {8'd5, 8'd4, 8'd2, 8'd1};
-        @(negedge clk); act_in = {8'd6, 8'd5, 8'd3, 8'd2};
-        @(negedge clk); act_in = {8'd8, 8'd7, 8'd5, 8'd4};
-        @(negedge clk); act_in = {8'd9, 8'd8, 8'd6, 8'd5};
+        act_in = pack_row(1, 2, 4, 5);
+        @(negedge clk); act_in = pack_row(2, 3, 5, 6);
+        @(negedge clk); act_in = pack_row(4, 5, 7, 8);
+        @(negedge clk); act_in = pack_row(5, 6, 8, 9);
 
-        // Thu het ket qua, sau do valid_out ve 0.
         @(negedge clk);
         valid_in = 0;
         act_in = 0;
-        repeat (7) @(negedge clk);
+        repeat (7) @(negedge clk); // Thu ket qua va cho valid_out ve 0.
         $finish;
     end
 endmodule

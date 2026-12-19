@@ -9,15 +9,13 @@ module systolic_1_pe (
 
     output reg                valid_out,
     output reg  signed [7:0]  act_out,
-    output reg  signed [31:0] psum_out,
-    output wire signed [7:0]  weight_out
+    output reg  signed [31:0] psum_out
 );
 
     reg  signed [7:0]  weight_reg;
     wire signed [15:0] product;
 
-    // Chuyen weight xuong PE ben duoi khi nap.
-    assign weight_out = weight_reg;
+    // weight_reg chi duoc nap khi weight_load duoc kich hoat.
     assign product = act_in * weight_reg;
 
     always @(posedge clk) begin

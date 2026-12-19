@@ -10,36 +10,26 @@ module systolic_1_pe (
     output reg                valid_out,
     output reg  signed [7:0]  act_out,
     output reg  signed [31:0] psum_out,
-    output wire signed [7:0]  weight_out
+    output reg  signed [7:0]  weight_out
 );
 
-    reg  signed [7:0]  weight_reg;
-    wire signed [15:0] product;
+    wire signed [15:0] product = act_in * weight_out;
 
-    // Chuyen weight xuong PE ben duoi khi nap.
-    assign weight_out = weight_reg;
-    assign product = act_in * weight_reg;
-
+    // weight_out cung la thanh ghi giu trong so cua PE.
     always @(posedge clk) begin
         if (rst) begin
-            weight_reg <= 8'sd0;
-            valid_out  <= 1'b0;
-            act_out    <= 8'sd0;
-            psum_out   <= 32'sd0;
+            weight_out <= 0;
+            valid_out  <= 0;
+            act_out    <= 0;
+            psum_out   <= 0;
         end else begin
-            // valid_out chi duoc kich hoat khi co du lieu hop le va weight khong duoc nap.
             valid_out <= valid_in && !weight_load;
-
-            // Nap weight hoac tinh MAC trong moi chu ky.
-            if (weight_load) begin
-                weight_reg <= weight_in;
-            end else if (valid_in) begin // Khi valid_in duoc kich hoat, tinh MAC va truyen du lieu ra ngoai.
-                // Truyen du lieu act_in ra ngoai.
+            if (weight_load)
+                weight_out <= weight_in;
+            else if (valid_in) begin
                 act_out  <= act_in;
-                // Tich signed duoc mo rong dau khi cong 32 bit.
                 psum_out <= psum_in + product;
             end
         end
     end
-
 endmodule
