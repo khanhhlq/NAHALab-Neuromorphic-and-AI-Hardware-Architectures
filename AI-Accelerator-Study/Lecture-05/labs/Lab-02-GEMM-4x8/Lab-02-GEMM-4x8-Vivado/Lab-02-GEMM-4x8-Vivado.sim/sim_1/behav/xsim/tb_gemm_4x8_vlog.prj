@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "C:/AMDDesignTools/2026.1/Vivado/data/rsb/busdef" \
+"../../../../../RTL/systolic_1_pe.v" \
+"../../../../../RTL/systolic_array_4x4.v" \
+"../../../../../Testbench/tb_gemm_4x8.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

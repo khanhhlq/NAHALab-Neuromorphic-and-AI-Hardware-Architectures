@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-01-Pipeline/RTL/conv2d.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv2d
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-01-Pipeline/RTL/pipeline.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pipeline
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-01-Pipeline/Testbench/tb_pipeline.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_pipeline
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-01-Pipeline/Lab-01-Pipeline-Vivado/Lab-01-Pipeline-Vivado.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

@@ -1,0 +1,49 @@
+#-----------------------------------------------------------
+# xsim v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sat Dec 19 23:31:53 2026
+# Process ID         : 24368
+# Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado/Lab-02-GEMM-4x8-Vivado.sim/sim_1/behav/xsim
+# Command line       : xsim.exe -mode tcl -source {xsim.dir/tb_gemm_4x8_behav/xsim_script.tcl}
+# Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado/Lab-02-GEMM-4x8-Vivado.sim/sim_1/behav/xsim/xsim.log
+# Journal file       : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado/Lab-02-GEMM-4x8-Vivado.sim/sim_1/behav/xsim\xsim.jou
+# Running On         : KHANHLQ
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics        
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14286 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 31466 MB
+# Available Virtual  : 11010 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_gemm_4x8_behav/xsim_script.tcl
+# xsim {tb_gemm_4x8_behav} -wdb {lab02.wdb} -autoloadwcfg -tclbatch {D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/wave.tcl}
+Time resolution is 1 ps
+source D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/wave.tcl
+## open_vcd lab02.vcd
+## log_vcd /tb_gemm_4x8/*
+INFO: HDL object /tb_gemm_4x8/a is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /tb_gemm_4x8/b is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /tb_gemm_4x8/first is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+INFO: HDL object /tb_gemm_4x8/gold is an unpacked array. VCD does not support unpacked array type according to IEEE LRM 1800-2009, section21.7.5.
+## set f [open wave.csv w]
+## puts $f "ns,tile,weight_load,valid_in,valid_out,col0,col1,col2,col3,count,errors,done,pass"
+## run 6 ns
+## for {set n 6} {$n <= 296} {incr n 10} {
+##     set line [list $n]
+##     foreach s {tile weight_load valid_in valid_out col0 col1 col2 col3 count errors done pass} {
+##         set r [expr {$s eq "valid_out" ? "bin" : "dec"}]
+##         lappend line [get_value -radix $r /tb_gemm_4x8/$s]
+##     }
+##     puts $f [join $line ,]
+##     if {$n < 296} {run 10 ns}
+## }
+## close $f
+## close_vcd
+## quit
+INFO: [Common 17-206] Exiting xsim at Sat Dec 19 23:31:57 2026...

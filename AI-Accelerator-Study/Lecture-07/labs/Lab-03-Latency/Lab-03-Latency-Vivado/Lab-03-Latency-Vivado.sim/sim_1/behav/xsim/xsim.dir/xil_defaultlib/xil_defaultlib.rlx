@@ -1,0 +1,8 @@
+0.7
+2020.2
+Jun 16 2026
+11:10:11
+D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-03-Latency/Lab-03-Latency-Vivado/Lab-03-Latency-Vivado.sim/sim_1/behav/xsim/glbl.v,1773749341,verilog,,,,glbl,,,,,,,,
+D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-03-Latency/RTL/conv2d.v,1797701681,verilog,,D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-03-Latency/RTL/pipeline.v,,conv2d,,,C:/AMDDesignTools/2026.1/Vivado/data/rsb/busdef,,,,,
+D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-03-Latency/RTL/pipeline.v,1797701681,verilog,,D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-03-Latency/Testbench/tb_pipeline.v,,pipeline,,,C:/AMDDesignTools/2026.1/Vivado/data/rsb/busdef,,,,,
+D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-03-Latency/Testbench/tb_pipeline.v,1797701681,verilog,,,,tb_pipeline,,,C:/AMDDesignTools/2026.1/Vivado/data/rsb/busdef,,,,,

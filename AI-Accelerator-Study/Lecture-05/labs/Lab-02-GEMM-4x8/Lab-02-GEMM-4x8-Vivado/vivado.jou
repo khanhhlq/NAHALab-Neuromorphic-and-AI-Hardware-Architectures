@@ -1,0 +1,33 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sun Dec 20 00:05:32 2026
+# Process ID         : 13600
+# Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent3844 D:\NAHALab-Neuromorphic-and-AI-Hardware-Architectures\AI-Accelerator-Study\Lecture-05\labs\Lab-02-GEMM-4x8\Lab-02-GEMM-4x8-Vivado\Lab-02-GEMM-4x8-Vivado.xpr
+# Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado/vivado.log
+# Journal file       : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado\vivado.jou
+# Running On         : KHANHLQ
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics        
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14286 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 31466 MB
+# Available Virtual  : 10403 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado/Lab-02-GEMM-4x8-Vivado.xpr
+update_compile_order -fileset sources_1
+launch_simulation -simset [get_filesets sim_direct ]
+source tb_gemm_4x8.tcl
+close_sim
+launch_simulation -simset [get_filesets sim_direct ]
+source tb_gemm_4x8.tcl
+create_wave_config; foreach {s fmt} {clk bin tile unsigned weight_load bin valid_in bin valid_out bin col0 dec col1 dec col2 dec col3 dec} {add_wave -radix $fmt /tb_gemm_4x8/$s}; restart; run 300 ns
+gui_zoom_wave -from 75ns -to 160ns

@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-03-BRAM/RTL/conv2d.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module conv2d
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-03-BRAM/Testbench/tb_conv2d.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_conv2d
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-03-BRAM/Lab-03-BRAM-Vivado/Lab-03-BRAM-Vivado.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
