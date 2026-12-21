@@ -1,7 +1,7 @@
-Running: xsim.dir/lab02check/xsimk.exe -runall -simmode gui -wdb lab02check.wdb -simrunnum 0 -socket 49861
+Running: xsim.dir/lab02check/xsimk.exe -runall -simmode gui -wdb lab02check.wdb -simrunnum 0 -socket 50065
 Design successfully loaded
-Design Loading Memory Usage: 18924 KB (Peak: 18924 KB)
+Design Loading Memory Usage: 17864 KB (Peak: 17864 KB)
 Design Loading CPU Usage: 124 ms
 Simulation completed
-Simulation Memory Usage: 19492 KB (Peak: 19492 KB)
-Simulation CPU Usage: 139 ms
+Simulation Memory Usage: 18420 KB (Peak: 18420 KB)
+Simulation CPU Usage: 124 ms

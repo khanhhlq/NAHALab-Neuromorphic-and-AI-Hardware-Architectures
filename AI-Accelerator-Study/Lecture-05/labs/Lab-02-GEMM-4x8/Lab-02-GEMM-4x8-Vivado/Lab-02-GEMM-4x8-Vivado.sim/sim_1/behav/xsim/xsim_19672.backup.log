@@ -1,0 +1,30 @@
+#-----------------------------------------------------------
+# xsim v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sun Dec 20 20:11:19 2026
+# Process ID         : 19672
+# Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado/Lab-02-GEMM-4x8-Vivado.sim/sim_1/behav/xsim
+# Command line       : xsim.exe -mode tcl -source {xsim.dir/lab02check/xsim_script.tcl}
+# Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado/Lab-02-GEMM-4x8-Vivado.sim/sim_1/behav/xsim/xsim.log
+# Journal file       : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Lab-02-GEMM-4x8-Vivado/Lab-02-GEMM-4x8-Vivado.sim/sim_1/behav/xsim\xsim.jou
+# Running On         : KHANHLQ
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics        
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14286 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 31466 MB
+# Available Virtual  : 9831 MB
+#-----------------------------------------------------------
+source xsim.dir/lab02check/xsim_script.tcl
+# xsim {lab02check} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+$finish called at time : 300 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Testbench/tb_gemm_4x8.v" Line 46
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Dec 20 20:11:24 2026...

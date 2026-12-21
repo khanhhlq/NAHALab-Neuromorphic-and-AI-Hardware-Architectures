@@ -3,5 +3,5 @@
 Jun 16 2026
 11:10:11
 D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/RTL/systolic_1_pe.v,1797700291,verilog,,D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/RTL/systolic_array_4x4.v,,systolic_1_pe,,,,,,,,
-D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/RTL/systolic_array_4x4.v,1797700291,verilog,,D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Testbench/tb_gemm_4x8.v,,systolic_array_4x4,,,,,,,,
+D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/RTL/systolic_array_4x4.v,1797772411,verilog,,D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Testbench/tb_gemm_4x8.v,,systolic_array_4x4,,,,,,,,
 D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Testbench/tb_gemm_4x8.v,1797755565,verilog,,,,tb_gemm_4x8,,,,,,,,
