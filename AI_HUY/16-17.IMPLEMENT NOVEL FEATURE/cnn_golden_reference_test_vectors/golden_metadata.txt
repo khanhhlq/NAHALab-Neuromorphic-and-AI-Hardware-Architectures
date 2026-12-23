@@ -1,0 +1,13 @@
+CNN Accelerator Golden Reference
+seed=20261025
+width=8
+height=8
+cin=4
+cout=4
+q_shift=3
+IFM layout: pixel-major HWC, address=(pixel_index*CIN+channel)
+DW weight layout: channel-major, address=channel*9+ky*3+kx
+PW weight layout: output-channel-major, address=out_channel*CIN+in_channel
+OFM layout: pixel-major, address=(pixel_index*COUT+out_channel)
+Quantization: arithmetic right shift, ReLU, saturate to [0,127]; applied after DW and PW.
+weight_data.mem order: all DW weights followed by all PW weights.

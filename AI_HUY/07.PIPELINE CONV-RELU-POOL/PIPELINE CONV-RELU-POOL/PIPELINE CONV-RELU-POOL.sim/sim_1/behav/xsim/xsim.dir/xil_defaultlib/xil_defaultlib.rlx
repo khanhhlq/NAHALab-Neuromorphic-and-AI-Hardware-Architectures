@@ -1,0 +1,12 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sim_1/new/tb_conv_relu_pool_top.v,1786006246,verilog,,,,tb_conv_relu_pool_top,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/conv3x3_axis.v,1786159692,verilog,,D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/conv_relu_pool_top.v,,conv3x3_axis,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/conv_relu_pool_top.v,1786156917,verilog,,D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/line_buffer.v,,conv_relu_pool_top,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/line_buffer.v,1786156514,verilog,,D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/maxpool2x2_axis.v,,line_buffer,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/maxpool2x2_axis.v,1786118680,verilog,,D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/relu_axis.v,,maxpool2x2_axis,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/relu_axis.v,1786005431,verilog,,D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sources_1/new/window_3x3_genn.v,,relu_axis,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+,,,,D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sim_1/new/tb_conv_relu_pool_top.v,,window_3x3_gen,,,,,,,,

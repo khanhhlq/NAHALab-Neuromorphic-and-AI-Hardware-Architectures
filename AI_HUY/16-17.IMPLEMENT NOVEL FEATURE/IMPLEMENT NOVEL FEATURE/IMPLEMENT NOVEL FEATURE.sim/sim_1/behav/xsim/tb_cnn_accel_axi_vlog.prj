@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef" \
+"../../../../IMPLEMENT NOVEL FEATURE.srcs/sources_1/new/cnn_accel_axi.v" \
+"../../../../IMPLEMENT NOVEL FEATURE.srcs/sources_1/new/controller.v" \
+"../../../../IMPLEMENT NOVEL FEATURE.srcs/sources_1/new/dw_conv_top.v" \
+"../../../../IMPLEMENT NOVEL FEATURE.srcs/sources_1/new/line_buffer.v" \
+"../../../../IMPLEMENT NOVEL FEATURE.srcs/sources_1/new/pe_array.v" \
+"../../../../IMPLEMENT NOVEL FEATURE.srcs/sources_1/new/pp_bram.v" \
+"../../../../IMPLEMENT NOVEL FEATURE.srcs/sources_1/new/quant_relu.v" \
+"../../../../IMPLEMENT NOVEL FEATURE.srcs/sim_1/new/tb_cnn_accel_axi.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

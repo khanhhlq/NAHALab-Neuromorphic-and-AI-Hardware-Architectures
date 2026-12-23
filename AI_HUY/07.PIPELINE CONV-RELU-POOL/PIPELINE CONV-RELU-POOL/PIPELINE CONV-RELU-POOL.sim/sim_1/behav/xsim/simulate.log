@@ -1,0 +1,29 @@
+Time resolution is 1 ps
+
+======================================================================
+   STARTING CONV -> RELU -> MAXPOOL PIPELINE END-TO-END SIMULATION   
+======================================================================
+
+[TB] Step 1: Loading Kernel Data (9 Bytes)...
+[TB] Kernel Load Complete!
+
+[TB] Step 2: Streaming Image Pixels (36 Bytes)...
+[MATCH] Pos index 0 (Row 0, Col 0) | HW Output: 0x00 | Golden: 0x00
+[MATCH] Pos index 1 (Row 0, Col 1) | HW Output: 0x1b | Golden: 0x1b
+[TB] All Input Pixels Successfully Streamed.
+
+[MATCH] Pos index 2 (Row 1, Col 0) | HW Output: 0x1f | Golden: 0x1f
+[MATCH] Pos index 3 (Row 1, Col 1) | HW Output: 0x05 | Golden: 0x05
+
+======================================================================
+                         SIMULATION REPORT                            
+======================================================================
+ Total Input Pixels Streamed : 36
+ Total Output Pixels Received: 4
+ Total Pipeline Latency      : 38 clock cycles
+ Total Error Count           : 0
+----------------------------------------------------------------------
+ VERDICT: [PASS] ALL HARDWARE OUTPUTS MATCH GOLDEN DATA PERFECTLY!
+======================================================================
+
+$finish called at time : 515 ns : File "D:/_Workspace/Research/AI HUY/07.PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL/PIPELINE CONV-RELU-POOL.srcs/sim_1/new/tb_conv_relu_pool_top.v" Line 115

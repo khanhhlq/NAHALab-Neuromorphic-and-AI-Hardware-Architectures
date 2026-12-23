@@ -1,0 +1,48 @@
+Time resolution is 1 ps
+
+==========================================================
+[SIMULATION] STARTING GEMM ACCELERATOR TESTBENCH...
+==========================================================
+
+==========================================================
+         1. MA TRAN GOLDEN C (READ FROM FILE HEX)         
+==========================================================
+--- Dang Hex 32-bit ---
+Row 0:  000000d0  ffffffc9  ffffff94  00000062
+Row 1:  fffffff5  fffffff6  0000003e  ffffffb3
+Row 2:  00000025  ffffff74  0000003e  fffffffc
+Row 3:  ffffffbf  fffffff6  ffffffd4  ffffffc4
+
+--- Dang Signed Decimal (So Nguyen) ---
+Row 0:     208     -55    -108      98
+Row 1:     -11     -10      62     -77
+Row 2:      37    -140      62      -4
+Row 3:     -65     -10     -44     -60
+
+========================================================
+                2. MA TRAN HARDWARE C (4x4)               
+==========================================================
+--- Dang Hex 32-bit ---
+Row 0:  000000d0  ffffffc9  ffffff94  00000062
+Row 1:  fffffff5  fffffff6  0000003e  ffffffb3
+Row 2:  00000025  ffffff74  0000003e  fffffffc
+Row 3:  ffffffbf  fffffff6  ffffffd4  ffffffc4
+
+--- Dang Signed Decimal (So Nguyen) ---
+Row 0:     208     -55    -108      98
+Row 1:     -11     -10      62     -77
+Row 2:      37    -140      62      -4
+Row 3:     -65     -10     -44     -60
+
+=======================================================
+               3. LOG CHECK ERROR (DEBUG)                
+=========================================================
+--> Khong co loi nao duoc phat hien!
+
+==========================================================
+**********************************************************
+***             RESULT: PASS HEHE (100%)                ***
+***    Toan bo 16/16 phan tu ma tran C khop 100%!       ***
+**********************************************************
+
+$finish called at time : 445 ns : File "D:/_Workspace/Research/AI HUY/05. GEMM HARDWARE ACCELERATOR 4x4 SYSTOLIC ARRAY DESIGN/GEMM 4X4 SYSTOLIC ARRAY DESIGN/GEMM 4X4 SYSTOLIC ARRAY DESIGN.srcs/sim_1/new/tb_gemm_accelerator_top.v" Line 117

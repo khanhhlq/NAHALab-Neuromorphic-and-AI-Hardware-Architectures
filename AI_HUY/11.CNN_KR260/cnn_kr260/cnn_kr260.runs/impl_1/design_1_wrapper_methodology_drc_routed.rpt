@@ -1,0 +1,55 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sat Aug 29 05:51:19 2026
+| Host         : MSI running 64-bit major release  (build 9200)
+| Command      : report_methodology -file design_1_wrapper_methodology_drc_routed.rpt -pb design_1_wrapper_methodology_drc_routed.pb -rpx design_1_wrapper_methodology_drc_routed.rpx
+| Design       : design_1_wrapper
+| Device       : xck26-sfvc784-2LV-c
+| Speed File   : -2LV
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max checks: <unlimited>
+             Checks found: 1
++---------+----------+------------------------------+--------+
+| Rule    | Severity | Description                  | Checks |
++---------+----------+------------------------------+--------+
+| LUTAR-1 | Warning  | LUT drives async reset alert | 1      |
++---------+----------+------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell design_1_i/LeNet5_Conv_IP_0/inst/u_s_axi/in_ch[2]_i_6, with 2 or more inputs, drives asynchronous preset/clear pin(s) design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/FSM_sequential_state_reg[0]/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/FSM_sequential_state_reg[1]/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/busy_reg/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/c1s2_start_reg/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/c3s4_start_reg/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/done_reg/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/fc_start_reg/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/u_fc_engine/max_score_reg[7]/PRE,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/u_fc_engine/neuron_cnt_reg[0]/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/u_fc_engine/neuron_cnt_reg[1]/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/u_fc_engine/neuron_cnt_reg[2]/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/u_fc_engine/neuron_cnt_reg[3]/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/u_fc_engine/neuron_cnt_reg[4]/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/u_fc_engine/neuron_cnt_reg[5]/CLR,
+design_1_i/LeNet5_Conv_IP_0/inst/u_lenet5_core/u_fc_engine/neuron_cnt_reg[6]/CLR
+ (the first 15 of 164 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+

@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_gemm_axi_wrapper1_behav/xsimk.exe -simmode gui -wdb tb_gemm_axi_wrapper1_behav.wdb -simrunnum 0 -socket 55793
+Design successfully loaded
+Design Loading Memory Usage: 11320 KB (Peak: 11320 KB)
+Design Loading CPU Usage: 62 ms
+Simulation completed
+Simulation Memory Usage: 12388 KB (Peak: 12388 KB)
+Simulation CPU Usage: 93 ms

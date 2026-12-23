@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef" \
+"../../../../PIPELINE CONV-RELU-POOL.srcs/sources_1/new/conv3x3_axis.v" \
+"../../../../PIPELINE CONV-RELU-POOL.srcs/sources_1/new/conv_relu_pool_top.v" \
+"../../../../PIPELINE CONV-RELU-POOL.srcs/sources_1/new/line_buffer.v" \
+"../../../../PIPELINE CONV-RELU-POOL.srcs/sources_1/new/maxpool2x2_axis.v" \
+"../../../../PIPELINE CONV-RELU-POOL.srcs/sources_1/new/relu_axis.v" \
+"../../../../PIPELINE CONV-RELU-POOL.srcs/sources_1/new/window_3x3_genn.v" \
+"../../../../PIPELINE CONV-RELU-POOL.srcs/sim_1/new/tb_conv_relu_pool_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

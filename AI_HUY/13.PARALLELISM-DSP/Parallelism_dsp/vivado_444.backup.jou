@@ -1,0 +1,60 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Sep 12 01:03:44 2026
+# Process ID         : 444
+# Current directory  : D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent22152 D:\_Workspace\Research\AI_HUY\13.PARALLELISM-DSP\Parallelism_dsp\Parallelism_dsp.xpr
+# Log file           : D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/vivado.log
+# Journal file       : D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp\vivado.jou
+# Running On         : MSI
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12650H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 8276 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 25456 MB
+# Available Virtual  : 13885 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.xpr
+update_compile_order -fileset sources_1
+close [ open {D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sources_1/new/module gemm_axi_stream_wrapper.v} w ]
+add_files {{D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sources_1/new/module gemm_axi_stream_wrapper.v}}
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sim_1/new/tb_gemm_axi_wrapper.v w ]
+add_files -fileset sim_1 D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sim_1/new/tb_gemm_axi_wrapper.v
+update_compile_order -fileset sim_1
+export_ip_user_files -of_objects  [get_files D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sim_1/new/tb_gemm_axi_wrapper.v] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sim_1/new/tb_gemm_axi_wrapper.v
+export_ip_user_files -of_objects  [get_files D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/matrix_a.mem] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/matrix_b.mem] -no_script -reset -force -quiet
+export_ip_user_files -of_objects  [get_files D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/matrix_c_golden.mem] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 {D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/matrix_a.mem D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/matrix_b.mem D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/matrix_c_golden.mem}
+export_ip_user_files -of_objects  [get_files D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sim_1/new/tb_gemm_accelerator_top.v] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sim_1/new/tb_gemm_accelerator_top.v
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sim_1/new/tb_gemm_axi_wrapper1.v w ]
+add_files -fileset sim_1 D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sim_1/new/tb_gemm_axi_wrapper1.v
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top tb_gemm_axi_wrapper1 [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+add_files -fileset sim_1 -norecurse {D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/input_a.mem D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/weight_b.mem D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/golden_c.mem}
+update_compile_order -fileset sim_1
+launch_simulation
+source tb_gemm_axi_wrapper1.tcl
+run all
+close_sim

@@ -1,0 +1,26 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.07534",
+   "Default View_TopLeft":"10,-339",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace inst zynq_ultra_ps_e_0 -pg 1 -lvl 2 -x 550 -y -10 -defaultsOSRD
+preplace inst axi_gpio_0 -pg 1 -lvl 1 -x 150 -y -140 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 4 -x 1330 -y -10 -defaultsOSRD
+preplace inst rst_ps8_0_99M -pg 1 -lvl 3 -x 1020 -y 70 -defaultsOSRD
+preplace netloc zynq_ultra_ps_e_0_pl_clk0 1 0 4 30 -30 260 90 850 -30 1190
+preplace netloc zynq_ultra_ps_e_0_pl_resetn0 1 2 1 840 -10n
+preplace netloc rst_ps8_0_99M_peripheral_aresetn 1 0 4 40 170 NJ 170 NJ 170 1200
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM1_FPD 1 2 2 840J -40 N
+preplace netloc axi_smc_M00_AXI 1 0 5 20 -60 260J -110 NJ -110 NJ -110 1460
+preplace netloc zynq_ultra_ps_e_0_M_AXI_HPM0_FPD 1 2 2 NJ -50 1200
+levelinfo -pg 1 0 150 550 1020 1330 1480
+pagesize -pg 1 -db -bbox -sgen 0 -410 1580 180
+"
+}
+{
+   "da_axi4_cnt":"2",
+   "da_board_cnt":"1",
+   "da_zynq_ultra_ps_e_cnt":"1"
+}

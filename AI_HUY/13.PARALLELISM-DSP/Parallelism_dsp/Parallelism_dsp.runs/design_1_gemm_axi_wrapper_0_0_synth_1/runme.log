@@ -1,0 +1,837 @@
+
+*** Running vivado
+    with args -log design_1_gemm_axi_wrapper_0_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_gemm_axi_wrapper_0_0.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Mon Sep 14 01:03:57 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_gemm_axi_wrapper_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:18 ; elapsed = 00:00:11 . Memory (MB): peak = 537.672 ; gain = 222.227
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP'.
+WARNING: [IP_Flow 19-3656] If you move the project, the path for repository 'd:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP' may become invalid. A better location for the repository would be in a path adjacent to the project. (Current project location is 'd:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.runs/design_1_gemm_axi_wrapper_0_0_synth_1'.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/AMD/2025.2/Vivado/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.cache/ip 
+Command: synth_design -top design_1_gemm_axi_wrapper_0_0 -part xck26-sfvc784-2LV-c -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xck26'
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 25652
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:01:41 . Memory (MB): peak = 2842.414 ; gain = 213.172
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_gemm_axi_wrapper_0_0' [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ip/design_1_gemm_axi_wrapper_0_0/synth/design_1_gemm_axi_wrapper_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'gemm_axi_wrapper' [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/gemm_axi_wrapper.v:2]
+INFO: [Synth 8-6157] synthesizing module 'gemm_accelerator_top' [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/gemm_accelerator_top.v:2]
+INFO: [Synth 8-6157] synthesizing module 'gemm_controller' [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/gemm_controller.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'gemm_controller' (0#1) [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/gemm_controller.v:2]
+INFO: [Synth 8-6157] synthesizing module 'memory_interface' [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/memory_interface.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'memory_interface' (0#1) [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/memory_interface.v:2]
+INFO: [Synth 8-6157] synthesizing module 'input_skewing' [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/input_skewing.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'input_skewing' (0#1) [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/input_skewing.v:2]
+INFO: [Synth 8-6157] synthesizing module 'systolic_array_8x8' [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/systolic_array_8x8.v:2]
+INFO: [Synth 8-6157] synthesizing module 'pe' [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/pe.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'pe' (0#1) [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/pe.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'systolic_array_8x8' (0#1) [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/systolic_array_8x8.v:2]
+INFO: [Synth 8-6157] synthesizing module 'accumulator_buffer' [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/accumulator_buffer.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'accumulator_buffer' (0#1) [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/accumulator_buffer.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'gemm_accelerator_top' (0#1) [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/gemm_accelerator_top.v:2]
+INFO: [Synth 8-226] default block is never used [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/gemm_axi_wrapper.v:268]
+INFO: [Synth 8-6155] done synthesizing module 'gemm_axi_wrapper' (0#1) [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ipshared/d6e3/Parallelism_dsp.srcs/sources_1/new/gemm_axi_wrapper.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_gemm_axi_wrapper_0_0' (0#1) [d:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.gen/sources_1/bd/design_1/ip/design_1_gemm_axi_wrapper_0_0/synth/design_1_gemm_axi_wrapper_0_0.v:53]
+INFO: [Synth 8-7129] Port s_axi_wdata[31] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[30] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[29] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[28] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[27] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[26] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[25] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[24] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[23] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[22] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[21] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[20] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[19] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[18] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[17] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[16] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[15] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[14] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[13] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[12] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[11] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[10] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[9] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[8] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[7] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[6] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[5] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[4] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[3] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[2] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[1] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[3] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[2] in module gemm_axi_wrapper is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[1] in module gemm_axi_wrapper is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:02:14 . Memory (MB): peak = 2984.859 ; gain = 355.617
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:02:15 . Memory (MB): peak = 3002.754 ; gain = 373.512
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:02:15 . Memory (MB): peak = 3002.754 ; gain = 373.512
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.183 . Memory (MB): peak = 3010.781 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 3106.500 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.306 . Memory (MB): peak = 3106.500 ; gain = 0.000
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:22 ; elapsed = 00:02:35 . Memory (MB): peak = 3106.500 ; gain = 477.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xck26-sfvc784-2LV-c
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:22 ; elapsed = 00:02:35 . Memory (MB): peak = 3106.500 ; gain = 477.258
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:02:35 . Memory (MB): peak = 3106.500 ; gain = 477.258
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'gemm_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                   CLEAR |                              001 |                              001
+                 LOAD_W0 |                              010 |                              010
+                COMPUTE0 |                              011 |                              011
+                 LOAD_W1 |                              100 |                              100
+                COMPUTE1 |                              101 |                              101
+                  FINISH |                              110 |                              110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'gemm_controller'
+INFO: [Synth 8-6904] The RAM "memory_interface:/ram_a_reg" of size (depth=128 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "memory_interface:/ram_b_reg" of size (depth=128 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:23 ; elapsed = 00:02:36 . Memory (MB): peak = 3106.500 ; gain = 477.258
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 8     
+	   2 Input    9 Bit       Adders := 1     
+	   2 Input    7 Bit       Adders := 7     
+	   2 Input    6 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 10    
++---Registers : 
+	               32 Bit    Registers := 128   
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 173   
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 2     
+	                3 Bit    Registers := 10    
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 8     
++---RAMs : 
+	             1024 Bit	(128 X 8 bit)          RAMs := 2     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 74    
+	   2 Input    9 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 80    
+	   2 Input    6 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 4     
+	   7 Input    4 Bit        Muxes := 2     
+	   2 Input    3 Bit        Muxes := 28    
+	   7 Input    3 Bit        Muxes := 3     
+	   7 Input    1 Bit        Muxes := 9     
+	   2 Input    1 Bit        Muxes := 138   
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 1248 (col length:96)
+BRAMs: 288 (col length: RAMB18 96 RAMB36 48)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+DSP Report: Generating DSP psum_out0, operation Mode is: C+A*B.
+DSP Report: operator psum_out0 is absorbed into DSP psum_out0.
+DSP Report: operator mult_result is absorbed into DSP psum_out0.
+INFO: [Synth 8-6904] The RAM "design_1_gemm_axi_wrapper_0_0/inst/u_gemm_core/u_memory/ram_a_reg" of size (depth=128 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "design_1_gemm_axi_wrapper_0_0/inst/u_gemm_core/u_memory/ram_b_reg" of size (depth=128 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[31] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[30] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[29] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[28] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[27] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[26] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[25] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[24] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[23] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[22] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[21] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[20] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[19] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[18] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[17] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[16] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[15] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[14] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[13] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[12] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[11] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[10] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[9] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[8] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[7] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[6] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[5] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[4] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[3] driven by constant 0
+INFO: [Synth 8-3917] design design_1_gemm_axi_wrapper_0_0 has port s_axi_rdata[2] driven by constant 0
+INFO: [Synth 8-7129] Port s_axi_wdata[31] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[30] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[29] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[28] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[27] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[26] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[25] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[24] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[23] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[22] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[21] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[20] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[19] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[18] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[17] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[16] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[15] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[14] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[13] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[12] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[11] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[10] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[9] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[8] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[7] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[6] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[5] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[4] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[3] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[2] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wdata[1] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[3] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[2] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_wstrb[1] in module design_1_gemm_axi_wrapper_0_0 is either unconnected or has no load
+INFO: [Synth 8-6904] The RAM "design_1_gemm_axi_wrapper_0_0/inst/u_gemm_core/u_memory/ram_a_reg" of size (depth=128 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+INFO: [Synth 8-6904] The RAM "design_1_gemm_axi_wrapper_0_0/inst/u_gemm_core/u_memory/ram_b_reg" of size (depth=128 x width=8) is automatically implemented using LUTRAM. BRAM implementation would be inefficient 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:43 ; elapsed = 00:03:03 . Memory (MB): peak = 3145.051 ; gain = 515.809
+---------------------------------------------------------------------------------
+ Sort Area is  psum_out0_0 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_10 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_11 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_12 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_13 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_14 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_15 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_16 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_17 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_18 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_19 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_1a : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_1b : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_1c : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_1d : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_1e : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_1f : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_2 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_20 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_21 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_22 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_23 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_24 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_25 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_26 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_27 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_28 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_29 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_2a : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_2b : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_2c : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_2d : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_2e : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_2f : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_3 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_30 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_31 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_32 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_33 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_34 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_35 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_36 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_37 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_38 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_39 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_3a : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_3b : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_3c : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_3d : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_3e : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_3f : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_4 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_40 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_5 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_6 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_7 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_8 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_9 : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_a : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_b : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_c : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_d : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_e : 0 0 : 566 566 : Used 1 time 100
+ Sort Area is  psum_out0_f : 0 0 : 566 566 : Used 1 time 100
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++------------------------------+-------------------------------------+-----------+----------------------+---------------+
+|Module Name                   | RTL Object                          | Inference | Size (Depth x Width) | Primitives    | 
++------------------------------+-------------------------------------+-----------+----------------------+---------------+
+|design_1_gemm_axi_wrapper_0_0 | inst/u_gemm_core/u_memory/ram_a_reg | Implied   | 128 x 8              | RAM64M8 x 32  | 
+|design_1_gemm_axi_wrapper_0_0 | inst/u_gemm_core/u_memory/ram_b_reg | Implied   | 128 x 8              | RAM64M8 x 32  | 
++------------------------------+-------------------------------------+-----------+----------------------+---------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 8      | 8      | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:45 ; elapsed = 00:03:10 . Memory (MB): peak = 3145.051 ; gain = 515.809
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping Report
++------------------------------+-------------------------------------+-----------+----------------------+---------------+
+|Module Name                   | RTL Object                          | Inference | Size (Depth x Width) | Primitives    | 
++------------------------------+-------------------------------------+-----------+----------------------+---------------+
+|design_1_gemm_axi_wrapper_0_0 | inst/u_gemm_core/u_memory/ram_a_reg | Implied   | 128 x 8              | RAM64M8 x 32  | 
+|design_1_gemm_axi_wrapper_0_0 | inst/u_gemm_core/u_memory/ram_b_reg | Implied   | 128 x 8              | RAM64M8 x 32  | 
++------------------------------+-------------------------------------+-----------+----------------------+---------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:47 ; elapsed = 00:03:12 . Memory (MB): peak = 3146.340 ; gain = 517.098
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:55 ; elapsed = 00:03:51 . Memory (MB): peak = 3281.707 ; gain = 652.465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:55 ; elapsed = 00:03:51 . Memory (MB): peak = 3281.707 ; gain = 652.465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:55 ; elapsed = 00:03:52 . Memory (MB): peak = 3281.707 ; gain = 652.465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:56 ; elapsed = 00:03:52 . Memory (MB): peak = 3281.707 ; gain = 652.465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:56 ; elapsed = 00:03:52 . Memory (MB): peak = 3281.707 ; gain = 652.465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:56 ; elapsed = 00:03:52 . Memory (MB): peak = 3281.707 ; gain = 652.465
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------------------------+-------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name                   | RTL Name                                              | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------------------------+-------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|design_1_gemm_axi_wrapper_0_0 | inst/u_gemm_core/u_skewing/ROW_DELAY[4].dly_reg[4][7] | 4      | 8     | YES          | NO                 | YES               | 8      | 0       | 
+|design_1_gemm_axi_wrapper_0_0 | inst/u_gemm_core/u_skewing/ROW_DELAY[5].dly_reg[5][7] | 5      | 8     | YES          | NO                 | YES               | 8      | 0       | 
+|design_1_gemm_axi_wrapper_0_0 | inst/u_gemm_core/u_skewing/ROW_DELAY[6].dly_reg[6][7] | 6      | 8     | YES          | NO                 | YES               | 8      | 0       | 
+|design_1_gemm_axi_wrapper_0_0 | inst/u_gemm_core/u_skewing/ROW_DELAY[7].dly_reg[7][7] | 7      | 8     | YES          | NO                 | YES               | 8      | 0       | 
++------------------------------+-------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|pe          | C+A*B       | 30     | 18     | 0      | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 0      | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 0      | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 0      | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 0      | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 0      | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 0      | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 0      | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|pe          | C+A*B       | 30     | 18     | 48     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY8   |    32|
+|2     |DSP48E2  |    64|
+|3     |LUT1     |     1|
+|4     |LUT2     |   294|
+|5     |LUT3     |    18|
+|6     |LUT4     |  2661|
+|7     |LUT5     |   105|
+|8     |LUT6     |  1395|
+|9     |MUXF7    |   256|
+|10    |MUXF8    |   128|
+|11    |RAM64M8  |    32|
+|12    |RAM64X1D |    32|
+|13    |SRL16E   |    32|
+|14    |FDCE     |  5412|
+|15    |FDRE     |    32|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:56 ; elapsed = 00:03:53 . Memory (MB): peak = 3281.707 ; gain = 652.465
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:42 ; elapsed = 00:03:48 . Memory (MB): peak = 3281.707 ; gain = 548.719
+Synthesis Optimization Complete : Time (s): cpu = 00:00:56 ; elapsed = 00:03:53 . Memory (MB): peak = 3281.707 ; gain = 652.465
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.355 . Memory (MB): peak = 3307.352 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 544 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 2 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 3426.121 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 128 instances were transformed.
+  DSP48E2 => DSP48E2 (DSP_ALU, DSP_A_B_DATA, DSP_C_DATA, DSP_MULTIPLIER, DSP_M_DATA, DSP_OUTPUT, DSP_PREADD, DSP_PREADD_DATA): 64 instances
+  RAM64M8 => RAM64M8 (RAMD64E(x8)): 32 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 32 instances
+
+Synth Design complete | Checksum: 1ca23e2
+INFO: [Common 17-83] Releasing license: Synthesis
+144 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:14 ; elapsed = 00:05:57 . Memory (MB): peak = 3426.121 ; gain = 1789.051
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.057 . Memory (MB): peak = 3426.121 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.runs/design_1_gemm_axi_wrapper_0_0_synth_1/design_1_gemm_axi_wrapper_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_gemm_axi_wrapper_0_0, cache-ID = c3ab7a1755c0933f
+INFO: [Coretcl 2-1174] Renamed 71 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.027 . Memory (MB): peak = 3426.121 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.runs/design_1_gemm_axi_wrapper_0_0_synth_1/design_1_gemm_axi_wrapper_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_gemm_axi_wrapper_0_0_utilization_synth.rpt -pb design_1_gemm_axi_wrapper_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Sep 14 01:11:26 2026...

@@ -1,0 +1,241 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sat Aug 29 05:53:53 2026
+# Process ID         : 27176
+# Current directory  : D:/_Workspace/Research/AI_HUY/11.CNN_KR260/cnn_kr260
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent20544 D:\_Workspace\Research\AI_HUY\11.CNN_KR260\cnn_kr260\cnn_kr260.xpr
+# Log file           : D:/_Workspace/Research/AI_HUY/11.CNN_KR260/cnn_kr260/vivado.log
+# Journal file       : D:/_Workspace/Research/AI_HUY/11.CNN_KR260/cnn_kr260\vivado.jou
+# Running On         : MSI
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12650H
+# CPU Frequency      : 2688 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 8276 MB
+# Swap memory        : 17686 MB
+# Total Virtual      : 25963 MB
+# Available Virtual  : 14188 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/_Workspace/Research/AI_HUY/11.CNN_KR260/cnn_kr260/cnn_kr260.xpr
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admpa100_2ms:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admpa100_2ms/1.0/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admpa100_2ms:part0:1.2 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admpa100_2ms/1.2/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admpa100_2ms:part0:1.3 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admpa100_2ms/1.3/board.xml as part xcvc1902-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admpa101_2ms:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admpa101_2ms/1.1/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admpa101_2ms:part0:1.2 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admpa101_2ms/1.2/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admpa101_2ms:part0:1.3 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admpa101_2ms/1.3/board.xml as part xcvm1802-vsva2197-2mp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admpa120_vp1202_2ms:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admpa120_vp1202_2ms/1.0/board.xml as part xcvp1202-vsva2785-2mhp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admpa120_vp1502_2ms:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admpa120_vp1502_2ms/1.0/board.xml as part xcvp1502-vsva2785-2mhp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admpb125_vp2502_2ms:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admpb125_vp2502_2ms/1.0/board.xml as part xcvp2502-vsvb3340-2mhp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part alpha-data.com:admva600_dev:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/AlphaData/admva600_dev/1.0/board.xml as part xcvc1902-vsva2197-1mp-i-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:microzed_7010:part0:1.3 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/microzed_7010/1.3/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:microzed_7020:part0:1.3 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/microzed_7020/1.3/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:minized:part0:1.2 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/minized/1.2/board.xml as part xc7z007sclg225-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:minized:part0:1.3 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/minized/1.3/board.xml as part xc7z007sclg225-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:picozed_7010_fmc2:part0:1.2 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/picozed_7010_fmc2/1.2/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:picozed_7010_fmc2:part0:1.3 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/picozed_7010_fmc2/1.3/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:picozed_7015_fmc2:part0:1.3 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/picozed_7015_fmc2/1.3/board.xml as part xc7z015clg485-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:picozed_7020_fmc2:part0:1.3 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/picozed_7020_fmc2/1.3/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:picozed_7030_fmc2:part0:1.3 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/picozed_7030_fmc2/1.3/board.xml as part xc7z030sbg485-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:ultrazed_7ev_cc:part0:1.5 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/ultrazed_7ev_cc/1.5/board.xml as part xczu7ev-fbvb900-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:zedboard:part0:1.4 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/zedboard/1.4/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part avnet.com:zuboard_1cg:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Avnet/zub1cg/1.0/board.xml as part xczu1cg-sbva484-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-z7-10:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/arty-z7-10/A.0/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-z7-10:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/arty-z7-10/1.1/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-z7-20:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/arty-z7-20/A.0/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:arty-z7-20:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/arty-z7-20/1.1/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:cora-z7-07s:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/cora-z7-07s/B.0/board.xml as part xc7z007sclg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:cora-z7-07s:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/cora-z7-07s/1.1/board.xml as part xc7z007sclg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:cora-z7-10:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/cora-z7-10/B.0/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:cora-z7-10:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/cora-z7-10/1.1/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:eclypse-z7:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/eclypse-z7/B.0/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:genesys2:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/genesys2/H/board.xml as part xc7k325tffg900-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zedboard:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/zedboard/1.0/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zedboard:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/zedboard/1.3/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-10:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/zybo-z7-10/A.0/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-10:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/zybo-z7-10/1.1/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-10:part0:1.2 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/zybo-z7-10/1.2/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-20:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/zybo-z7-20/A.0/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-20:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/zybo-z7-20/1.1/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo-z7-20:part0:1.2 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/zybo-z7-20/1.2/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part digilentinc.com:zybo:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/Digilent/zybo/B.3/board.xml as part xc7z010clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwave-global.com:iw_g42m_zu29_4e008g_e032g_lie:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G42M-ZU29-4E008G-E032G-LIE/1.0/board.xml as part xczu29dr-ffvf1760-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwave-global.com:iw_g42m_zu49_4e008g_e032g_lie:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G42M-ZU49-4E008G-E032G-LIE/1.0/board.xml as part xczu49dr-ffvf1760-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g28m-sm20-3d512m-e008g-bie:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g28m-sm20-3d512m-e008g-bie/1.0/board.xml as part xc7z020clg400-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g30m-c4cg-4e002g-e008g-lia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g30m-c4cg-4e002g-e008g-lia/1.0/board.xml as part xczu4cg-fbvb900-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g30m-c4eg-4e002g-e008g-bid:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g30m-c4eg-4e002g-e008g-bid/1.0/board.xml as part xczu4eg-fbvb900-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g30m-c4ev-4e002g-e008g-lia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g30m-c4ev-4e002g-e008g-lia/1.0/board.xml as part xczu4ev-fbvb900-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g30m-c7cg-4e004g-e008g-lia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g30m-c7cg-4e004g-e008g-lia/1.0/board.xml as part xczu7cg-fbvb900-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g30m-c7cg-4e004g-e008g-liy:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g30m-c7cg-4e004g-e008g-liy/1.0/board.xml as part xczu7cg-fbvb900-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g30m-c7ev-4e004g-e008g-lea:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g30m-c7ev-4e004g-e008g-lea/1.0/board.xml as part xczu7ev-fbvb900-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g30m-c7ev-4e004g-e008g-lia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g30m-c7ev-4e004g-e008g-lia/1.0/board.xml as part xczu7ev-fbvb900-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-11eg-4e004g-e008g-lia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g35m-11eg-4e004g-e008g-lia/1.0/board.xml as part xczu11eg-ffvc1760-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-11eg-4e008g-e008g-bia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-11EG-4E008G-E008G-BIA/1.0/board.xml as part xczu11eg-ffvc1760-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-17eg-4e004g-e008g-lia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g35m-17eg-4e004g-e008g-lia/1.0/board.xml as part xczu17eg-ffvc1760-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e004g-e008g-bef:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E004G-E008G-BEF/1.0/board.xml as part xczu19eg-ffvc1760-3-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e004g-e008g-big:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E004G-E008G-BIG/1.0/board.xml as part xczu19eg-ffvc1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e004g-e008g-bii:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E004G-E008G-BII/1.0/board.xml as part xczu19eg-ffvc1760-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e004g-e008g-bij:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E004G-E008G-BIJ/1.0/board.xml as part xczu19eg-ffvc1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e004g-e008g-lia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g35m-19eg-4e004g-e008g-lia/1.0/board.xml as part xczu19eg-ffvc1760-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e004g-e008g-lie:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E004G-E008G-LIE/1.0/board.xml as part xczu19eg-ffvc1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e004g-e008g-lih:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E004G-E008G-LIH/1.0/board.xml as part xczu19eg-ffvc1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e004g-e128g-bia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E004G-E128G-BIA/1.0/board.xml as part xczu19eg-ffvc1760-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e008g-e008g-bie:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E008G-E008G-BIE/1.0/board.xml as part xczu19eg-ffvc1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e008g-e008g-bij:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E008G-E008G-BIJ/1.0/board.xml as part xczu19eg-ffvc1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g35m-19eg-4e008g-e016g-bia:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G35M-19EG-4E008G-E016G-BIA/1.0/board.xml as part xczu19eg-ffvc1760-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g36s-2cg1-4e002g-e008g-bee:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g36s-2cg1-4e002g-e008g-bee/1.0/board.xml as part xczu2cg-sfvc784-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g36s-4ev1-4e002g-e008g-bee:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iw-g36s-4ev1-4e002g-e008g-bee/1.0/board.xml as part xczu4ev-sfvc784-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g47m-k19p-4e008g-q128m-lif:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G47M-K19P-4E008G-Q128M-LIF/1.0/3.1/board.xml as part xcku19p-ffvb2104-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part iwavesystems.com:iw-g57m-2302-4l004g-e016g-beb:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/iWave/iW-G57M-2302-4L004G-E016G-BEB/2.0/board.xml as part xcve2302-sfva784-1lp-e-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part newwavedesign.com:v1161_vc1902:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NewWaveDesign/v1161_vc1902/1.1/board.xml as part xcvc1902-vsva2197-2mp-i-l specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part newwavedesign.com:v1161_vm1802:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NewWaveDesign/v1161_vm1802/1.1/board.xml as part xcvm1802-vsva2197-2mp-i-l specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part newwavedesign.com:v1163_vc1902:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NewWaveDesign/v1163_vc1902/1.1/board.xml as part xcvc1902-vsva2197-2mp-i-l specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part newwavedesign.com:v1163_vm1802:part0:1.1 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NewWaveDesign/v1163_vm1802/1.1/board.xml as part xcvm1802-vsva2197-2mp-i-l specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part newwavedesign.com:v6065_vp1702:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NewWaveDesign/v6065_vp1702/1.0/board.xml as part xcvp1702-vsva3340-2mhp-i-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part newwavedesign.com:v6068_vp1702:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NewWaveDesign/v6068_vp1702/1.0/board.xml as part xcvp1702-vsva3340-2mhp-i-s specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:aller_au_plus:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/Aller_AU_Plus/1.0/board.xml as part xcau7p-sbvc484-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:callistok7devboard7k325t:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/callistoK7DevBoard7K325T/1.0/board.xml as part xc7k325tfbg676-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:callistok7devboard7k410t:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/callistoK7DevBoard7K410T/1.0/board.xml as part xc7k410tfbg676-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:eaglecore_zu:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/EagleCore-ZU/1.0/board.xml as part xczu3tcg-sfvc784-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:mimas_au_plus_dev_va0.0:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/Mimas_AU_Plus_dev_VA0.0/1.0/board.xml as part xcau7p-sbvc484-1-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:nereiddevboard7k325t:part0:4.2 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/NereidDevBoard7K325T/4.2/board.xml as part xc7k325tfbg676-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:nereiddevboard7k410t:part0:2.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/NereidDevBoard7K410T/2.0/board.xml as part xc7k410tfbg676-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:nereiddevboard7k410t:part0:4.2 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/NereidDevBoard7K410T/4.2/board.xml as part xc7k410tfbg676-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:proteus410t:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/ProteusDevBoard7K410T/1.0/board.xml as part xc7k410tfbg676-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:proteus_325t:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/ProteusDevBoard7K325T/1.0/board.xml as part xc7k325tfbg676-2 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:styx:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/Styx/1.0/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part numato.com:tityra:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/NumatoLab/Tityra_D200/1.0/board.xml as part xc7z020clg484-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:brk1900-7cg:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/BRK1900-7CG/1.0/board.xml as part xczu7cg-ffvc1156-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:brk1900-7cg:part0:2.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/BRK1900-7CG/2.0/board.xml as part xczu7cg-ffvc1156-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:brk1900-7eg:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/BRK1900-7EG/1.0/board.xml as part xczu7eg-ffvc1156-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:brk1900-7eg:part0:2.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/BRK1900-7EG/2.0/board.xml as part xczu7eg-ffvc1156-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:brk1900-7ev:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/BRK1900-7EV/1.0/board.xml as part xczu7ev-ffvc1156-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:brk1900-7ev:part0:2.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/BRK1900-7EV/2.0/board.xml as part xczu7ev-ffvc1156-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:szg-hub1450-au10p-10g:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/SZG-HUB1450-AU10P-10G/1.0/board.xml as part xcau10p-ffvb676-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:xem7350-k410t-3e:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/XEM7350-K410T-3E/1.0/board.xml as part xc7k410tffg676-3 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:xem7350-k410t:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/XEM7350-K410T/1.0/board.xml as part xc7k410tffg676-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:xem7360-k410t-3e:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/XEM7360-K410T-3E/1.0/board.xml as part xc7k410tffg676-3 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:xem7360-k410t:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/XEM7360-K410T/1.0/board.xml as part xc7k410tffg676-1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:xem8305-au15p-1e:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/XEM8305-AU15P-1E/1.0/board.xml as part xcau15p-ffvb676-1-e specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part opalkelly.com:xem8305-au15p-2e:part0:1.0 available at D:/XilinxBoardStore-2025.2/XilinxBoardStore-2025.2/boards/OpalKelly/XEM8305-AU15P-2E/1.0/board.xml as part xcau15p-ffvb676-2-e specified in board_part file is either invalid or not available
+INFO: [Common 17-14] Message 'Board 49-26' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+Scanning sources...
+Finished scanning sources
+WARNING: [Board 49-151] The current board 'xilinx.com::kr260_som:1.1' is from a local repo. The vivado install has a corresponding board with version greater than or equal to the local repo board. Please use boards from vivado install to avoid any upgrade/migrate issues
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/_Workspace/Research/AI_HUY/11.CNN_KR260/cnn_kr260'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/AMD/2025.2/Vivado/data/ip'.
+open_project: Time (s): cpu = 00:02:29 ; elapsed = 00:02:18 . Memory (MB): peak = 2765.535 ; gain = 1346.664
+update_compile_order -fileset sources_1
+open_run impl_1
+INFO: [Device 21-403] Loading part xck26-sfvc784-2LV-c
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.510 . Memory (MB): peak = 3836.352 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 121 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2025.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.062 . Memory (MB): peak = 3836.352 ; gain = 0.000
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 4047.512 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 4047.512 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 4057.199 ; gain = 9.688
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 4057.199 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 4563.434 ; gain = 506.234
+Read Physdb Files: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 4563.434 ; gain = 515.922
+Restored from archive | CPU: 8.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 4563.434 ; gain = 515.922
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 4563.434 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 82 instances were transformed.
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 1 instance 
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 6 instances
+  RAM32M16 => RAM32M16 (RAMD32(x14), RAMS32(x2)): 72 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 3 instances
+
+open_run: Time (s): cpu = 00:00:50 ; elapsed = 00:00:41 . Memory (MB): peak = 5076.266 ; gain = 2279.012
+open_report: Time (s): cpu = 00:00:46 ; elapsed = 00:00:38 . Memory (MB): peak = 5313.277 ; gain = 212.703
+create_clock -period 10.000 -name clk [get_ports clk]
+WARNING: [Vivado 12-584] No ports matched 'clk'.
+ERROR: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clk]'.
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+create_clock -period 10.000 -name clk [get_ports aclk]
+WARNING: [Vivado 12-584] No ports matched 'aclk'.
+ERROR: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports aclk]'.
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+create_clock -period 10.000 -name aclk [get_ports clk]
+WARNING: [Vivado 12-584] No ports matched 'clk'.
+ERROR: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clk]'.
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+create_clock -period 10.000 -name aclk [get_ports aclk]
+WARNING: [Vivado 12-584] No ports matched 'aclk'.
+ERROR: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports aclk]'.
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+get_ports *clk*
+WARNING: [Vivado 12-584] No ports matched '*clk*'.
+-period 10.000 -name clk [get_ports clk]
+WARNING: [Vivado 12-584] No ports matched 'clk'.
+invalid command name "-period"
+reate_clock -period 10.000 -name clk [get_ports clk]
+WARNING: [Vivado 12-584] No ports matched 'clk'.
+invalid command name "reate_clock"
+reate_clock -period 10.000 -name clk [get_ports clk]
+WARNING: [Vivado 12-584] No ports matched 'clk'.
+invalid command name "reate_clock"
+create_clock -period 10.000 -name clk [get_ports clk]
+WARNING: [Vivado 12-584] No ports matched 'clk'.
+ERROR: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports clk]'.
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+create_clock -period 10.000 -name aclk [get_ports aclk]
+WARNING: [Vivado 12-584] No ports matched 'aclk'.
+ERROR: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports aclk]'.
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+create_clock -period 10.000 -name aclk [get_ports aclk]
+WARNING: [Vivado 12-584] No ports matched 'aclk'.
+ERROR: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports aclk]'.
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+get_ports *
+WARNING: [Vivado 12-584] No ports matched '*'.
+create_clock -period 10.000 -name aclk [get_pins -hier *aclk]
+ERROR: [Vivado 12-2784] Failed to create a clock with 524 sources, which is larger than the current limit of 64.
+Resolution: Correct your clock constraint to specify fewer sources than the current limit.
+create_clock -period 10.000 -name aclk [get_pins inst/aclk]
+WARNING: [Vivado 12-508] No pins matched 'inst/aclk'.
+ERROR: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_pins inst/aclk]'.
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+set_switching_activity -default_toggle_rate 12.5 [get_designs]
+ERROR: [Vivado 12-4739] set_switching_activity:No valid object(s) found for '-objects '.
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+report_power -name {power_1}
+Command: report_power -name power_1
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+INFO: [Common 17-41] Interrupt caught. Command should exit soon.
+1 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power failed
+report_power: Time (s): cpu = 00:00:13 ; elapsed = 00:00:12 . Memory (MB): peak = 7012.500 ; gain = 36.234
+INFO: [Common 17-344] 'report_power' was cancelled
+report_power -name {power_2}
+Command: report_power -name power_2
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+WARNING: [Power 33-332] Found switching activity that implies high-fanout reset nets being asserted for excessive periods of time which may result in inaccurate power analysis.
+Resolution: To review and fix problems, please run Power Constraints Advisor in the GUI from Tools > Power Constraints Advisor or run report_power with the -advisory option to generate a text report.
+0 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+report_power completed successfully
+report_power: Time (s): cpu = 00:00:27 ; elapsed = 00:00:24 . Memory (MB): peak = 7012.500 ; gain = 0.000
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Aug 29 06:24:57 2026...

@@ -1,0 +1,7 @@
+Time resolution is 1 ps
+
+------------------------------------------------
+>>> PASS SIMULATION 100% (0 LỖI / 1000 SAMPLE) <<<
+------------------------------------------------
+
+$stop called at time : 10045 ns : File "D:/_Workspace/Research/AI HUY/04. INT8 HARDWARE MAC UNIT DESIGN - VERIFICATION/MAC_INT8_Project/MAC_INT8_Project.srcs/sim_1/new/tb_mac_unit.v" Line 74

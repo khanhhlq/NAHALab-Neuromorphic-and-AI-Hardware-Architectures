@@ -1,0 +1,13 @@
+Time resolution is 1 ps
+=== DOC FILE DU LIEU TEST (.mem, sinh boi gen_data.py) ===
+=== NAP MA TRAN A (128 byte) QUA S_AXIS ===
+=== NAP MA TRAN B (128 byte) QUA S_AXIS ===
+=== KIEM TRA RAM SAU NAP: 0 loi ===
+=== GHI CTRL_REG = 1 (START) QUA AXI4-LITE ===
+=== DA THAY DONE = 1 QUA STATUS_REG (poll) ===
+=== NHAN MA TRAN C (64 tu int32) QUA M_AXIS ===
+
+========================================
+KET QUA: 64/64 PASS - TAT CA DUNG
+========================================
+$finish called at time : 4115 ns : File "D:/_Workspace/Research/AI_HUY/13.PARALLELISM-DSP/Parallelism_dsp/Parallelism_dsp.srcs/sim_1/new/tb_gemm_axi_wrapper3.v" Line 240

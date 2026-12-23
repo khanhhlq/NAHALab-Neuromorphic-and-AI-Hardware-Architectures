@@ -1,0 +1,12 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sim_1/new/tb_conv2d_tiling_wrapper.v,1788947531,verilog,,,,tb_conv2d_tiling_wrapper,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/acc_bram.v,1788932333,verilog,,D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/axis_fsm_ctrl.v,,acc_bram,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/axis_fsm_ctrl.v,1788931080,verilog,,D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/conv2d_tiling_top.v,,axis_fsm_ctrl,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/conv2d_tiling_top.v,1788933047,verilog,,D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/conv2d_tiling_wrapper.v,,conv2d_tiling_top,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/conv2d_tiling_wrapper.v,1788947250,verilog,,D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/conv_pe.v,,conv2d_tiling_wrapper,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/conv_pe.v,1788947165,verilog,,D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/line_buffer_3x3.v,,conv_pe,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sources_1/new/line_buffer_3x3.v,1788931631,verilog,,D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sim_1/new/tb_conv2d_tiling_wrapper.v,,line_buffer_3x3,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,

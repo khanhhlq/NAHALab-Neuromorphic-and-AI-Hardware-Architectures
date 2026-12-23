@@ -1,0 +1,18 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x00007ffa718c4fc8, pid=444, tid=17528
+#
+# JRE version: OpenJDK Runtime Environment Temurin-21.0.5+11 (21.0.5+11) (build 21.0.5+11-LTS)
+# Java VM: OpenJDK 64-Bit Server VM Temurin-21.0.5+11 (21.0.5+11-LTS, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# Problematic frame:
+# srcscan starts
+INFO: analyzing module accumulator_buffer (VERI-9002)
+INFO: analyzing module gemm_accelerator_top (VERI-9002)
+INFO: analyzing module gemm_controller (VERI-9002)
+INFO: analyzing module input_skewing (VERI-9002)
+INFO: analyzing module memory_interface (VERI-9002)
+INFO: analyzing module pe (VERI-9002)
+INFO: analyzing module systolic_array_8x8 (VERI-9002)
+INFO: analyzing module gemm_axi_stream_wrapper (VERI-9002)
+srcscan exits with return value 0

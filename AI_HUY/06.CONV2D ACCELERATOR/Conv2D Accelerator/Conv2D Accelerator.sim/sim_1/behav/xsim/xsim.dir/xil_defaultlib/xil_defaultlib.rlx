@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+D:/_Workspace/Research/AI HUY/06. CONV2D ACCELERATOR/Conv2D Accelerator/Conv2D Accelerator.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+D:/_Workspace/Research/AI HUY/06. CONV2D ACCELERATOR/Conv2D Accelerator/Conv2D Accelerator.srcs/sim_1/new/tb_top_conv2d.v,1785921881,verilog,,,,tb_top_conv2d,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI HUY/06. CONV2D ACCELERATOR/Conv2D Accelerator/Conv2D Accelerator.srcs/sources_1/new/bram_sdp.v,1785927541,verilog,,D:/_Workspace/Research/AI HUY/06. CONV2D ACCELERATOR/Conv2D Accelerator/Conv2D Accelerator.srcs/sources_1/new/conv2d_controller.v,,bram_sdp,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI HUY/06. CONV2D ACCELERATOR/Conv2D Accelerator/Conv2D Accelerator.srcs/sources_1/new/conv2d_controller.v,1785926774,verilog,,D:/_Workspace/Research/AI HUY/06. CONV2D ACCELERATOR/Conv2D Accelerator/Conv2D Accelerator.srcs/sources_1/new/top_conv2d.v,,conv2d_controller,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/_Workspace/Research/AI HUY/06. CONV2D ACCELERATOR/Conv2D Accelerator/Conv2D Accelerator.srcs/sources_1/new/top_conv2d.v,1785926784,verilog,,D:/_Workspace/Research/AI HUY/06. CONV2D ACCELERATOR/Conv2D Accelerator/Conv2D Accelerator.srcs/sim_1/new/tb_top_conv2d.v,,top_conv2d,,,../../../../../../../../../AMD/2025.2/Vivado/data/rsb/busdef,,,,,

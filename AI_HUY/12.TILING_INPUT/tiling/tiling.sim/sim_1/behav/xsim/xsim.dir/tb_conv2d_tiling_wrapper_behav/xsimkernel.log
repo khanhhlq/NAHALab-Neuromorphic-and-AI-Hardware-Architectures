@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_conv2d_tiling_wrapper_behav/xsimk.exe -simmode gui -wdb tb_conv2d_tiling_wrapper_behav.wdb -simrunnum 0 -socket 65103
+Design successfully loaded
+Design Loading Memory Usage: 11064 KB (Peak: 11064 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 12676 KB (Peak: 12676 KB)
+Simulation CPU Usage: 61 ms

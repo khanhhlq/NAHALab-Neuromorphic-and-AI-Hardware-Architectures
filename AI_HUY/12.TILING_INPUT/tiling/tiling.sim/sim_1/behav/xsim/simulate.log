@@ -1,0 +1,27 @@
+Time resolution is 1 ps
+=================================================
+[THONG BAO] BAT DAU MO PHONG CONV2D TILING TOP (AXI-LITE)
+=================================================
+[LUONG OUT] Cho phan cung tinh toan va xa du lieu tu BRAM...
+[AXI-LITE] Dang ghi 9 trong so Kernel vao thanh ghi qua AXI-Lite...
+[KHOI TAO] Da nap thanh cong 9 trong so Kernel:
+          [ -26   92   97]
+          [ -33   51  -67]
+          [ 106   75  -36]
+-------------------------------------------------
+[LUONG IN] Bat dau gui 3072 bytes input (3 Tiles x 1024 bytes)...
+[LUONG IN] Dang truyen Tile 0 (Byte 0 -> 1023)...
+[LUONG IN] Dang truyen Tile 1 (Byte 1024 -> 2047)...
+[LUONG IN] Dang truyen Tile 2 (Byte 2048 -> 3071)...
+[LUONG IN] Hoan thanh truyen thanh cong 3072 bytes.
+-------------------------------------------------
+[THONG BAO TLAST] Co m_axis_tlast da bat DUNG nhip tai mau cuoi 899.
+=================================================
+[TONG KET KIEM THU PHAN CUNG]
+ - Tong so mau kiem tra : 900 / 900
+ - So mau TRUNG KHOP     : 900 / 900
+ - So mau BI LOI         : 0 / 900
+-------------------------------------------------
+===> KET QUA: THANH CONG RUOIRANG - DAT 900/900 MATCH! <===
+=================================================
+$finish called at time : 40515 ns : File "D:/_Workspace/Research/AI_HUY/12.TILING_INPUT/tiling/tiling.srcs/sim_1/new/tb_conv2d_tiling_wrapper.v" Line 242

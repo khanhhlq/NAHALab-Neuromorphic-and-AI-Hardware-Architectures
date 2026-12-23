@@ -1,0 +1,37 @@
+Time resolution is 1 ps
+==============================================================
+[TB] cnn_accel_axi | Q_SHIFT=3 | AXI-Lite + AXIS (DMA gia lap)
+==============================================================
+[TB] thanh ghi co ban OK (ID=434e4e31)
+[TB] MISMATCH T1 golden word 0: got 00000000 exp 01010101
+[TB][ERROR] OFM khop 64/64 word  (t=10745000)
+[TB] T1 golden : OFM 63/64 word khop, proto_err=0, out_cnt=64
+[TB] LATENCY = 404 chu ky (start->done)
+[TB] MISMATCH T2 stress+bp word 0: got 00000000 exp 01010101
+[TB][ERROR] OFM khop 64/64 word  (t=21505000)
+[TB] T2 stress+bp : OFM 63/64 word khop, proto_err=0, out_cnt=64
+[TB] MISMATCH T3b hoi phuc word 0: got 00000000 exp 01010101
+[TB][ERROR] OFM khop 64/64 word  (t=36605000)
+[TB] T3b hoi phuc : OFM 63/64 word khop, proto_err=0, out_cnt=64
+[TB] MISMATCH T4b hoi phuc word 0: got 00000000 exp 01010101
+[TB][ERROR] OFM khop 64/64 word  (t=53115000)
+[TB] T4b hoi phuc : OFM 63/64 word khop, proto_err=0, out_cnt=64
+[TB] MISMATCH T5 manual start word 0: got 00000000 exp 01010101
+[TB][ERROR] OFM khop 64/64 word  (t=66685000)
+[TB] T5 manual start : OFM 63/64 word khop, proto_err=0, out_cnt=64
+[TB] MISMATCH T6 sau soft reset word 0: got 00000000 exp 01010101
+[TB][ERROR] OFM khop 64/64 word  (t=79465000)
+[TB] T6 sau soft reset : OFM 63/64 word khop, proto_err=0, out_cnt=64
+[TB] MISMATCH T7 lap lai word 0: got 00000000 exp 01010101
+[TB][ERROR] OFM khop 64/64 word  (t=90045000)
+[TB] T7 lap lai : OFM 63/64 word khop, proto_err=0, out_cnt=64
+[TB] MISMATCH T7 lap lai word 0: got 00000000 exp 01010101
+[TB][ERROR] OFM khop 64/64 word  (t=100635000)
+[TB] T7 lap lai : OFM 63/64 word khop, proto_err=0, out_cnt=64
+[TB] MISMATCH T7 lap lai word 0: got 00000000 exp 01010101
+[TB][ERROR] OFM khop 64/64 word  (t=111225000)
+[TB] T7 lap lai : OFM 63/64 word khop, proto_err=0, out_cnt=64
+--------------------------------------------------------------
+AXI TESTS FAIL : 9 errors / 88 checks
+--------------------------------------------------------------
+$finish called at time : 111245 ns : File "D:/_Workspace/Research/AI_HUY/16-17.IMPLEMENT NOVEL FEATURE/IMPLEMENT NOVEL FEATURE/IMPLEMENT NOVEL FEATURE.srcs/sim_1/new/tb_cnn_accel_axi.v" Line 302
