@@ -13,3 +13,4 @@ if __name__ == "__main__":
     np.savetxt(folder / "activations.txt", A, "%2d")
     np.savetxt(folder / "weights.txt", B, "%2d")
     np.savetxt(folder / "output.txt", A @ B, "%2d")
+    
