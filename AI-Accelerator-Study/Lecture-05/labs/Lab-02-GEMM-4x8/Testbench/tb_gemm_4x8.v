@@ -16,9 +16,22 @@ module tb_gemm_4x8;
 
     reg [7:0] a[0:31], b[0:31];
     integer tile, fd, r, j;
+    integer fa, fb, i, act, weight;
     initial begin
-        $readmemh("a.mem", a);
-        $readmemh("b.mem", b);
+        // Doc 32 gia tri thap phan tu moi file.
+        fa = $fopen("activations.txt", "r");
+        fb = $fopen("weights.txt", "r");
+        if (!fa || !fb) $finish;
+        for (i=0; i<32; i=i+1) begin
+            if ($fscanf(fa, "%d", act) != 1) $finish;
+            if ($fscanf(fb, "%d", weight) != 1) $finish;
+            if (act < -128 || act > 127 || weight < -128 || weight > 127) $finish;
+            a[i] = act;
+            b[i] = weight;
+        end
+        $fclose(fa);
+        $fclose(fb);
+
         fd = $fopen("output.csv", "w");
         @(negedge clk);
         rst = 0;

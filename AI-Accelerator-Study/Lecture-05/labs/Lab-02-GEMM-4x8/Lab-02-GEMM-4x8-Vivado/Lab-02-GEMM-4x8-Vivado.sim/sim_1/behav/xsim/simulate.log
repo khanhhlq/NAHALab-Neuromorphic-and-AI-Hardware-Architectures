@@ -1,2 +1,2 @@
 Time resolution is 1 ps
-$finish called at time : 300 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Testbench/tb_gemm_4x8.v" Line 46
+$finish called at time : 300 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-02-GEMM-4x8/Testbench/tb_gemm_4x8.v" Line 59

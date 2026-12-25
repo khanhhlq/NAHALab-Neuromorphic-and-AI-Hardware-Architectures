@@ -10,6 +10,6 @@ B = np.vstack([I, 2*I])
 # Chi ghi file khi chay truc tiep.
 if __name__ == "__main__":
     folder = Path(__file__).resolve().parent
-    np.savetxt(folder / "a.mem", A.ravel(), "%02x")
-    np.savetxt(folder / "b.mem", B.ravel(), "%02x")
-    np.savetxt(folder / "gold.mem", (A @ B).ravel(), "%08x")
+    np.savetxt(folder / "activations.txt", A, "%2d")
+    np.savetxt(folder / "weights.txt", B, "%2d")
+    np.savetxt(folder / "output.txt", A @ B, "%2d")
