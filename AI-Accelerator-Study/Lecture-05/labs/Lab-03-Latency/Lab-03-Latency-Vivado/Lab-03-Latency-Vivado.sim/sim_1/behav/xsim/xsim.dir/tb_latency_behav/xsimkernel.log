@@ -1,4 +1,4 @@
-Running: xsim.dir/tb_latency_behav/xsimk.exe -simmode gui -wdb tb_latency_behav.wdb -simrunnum 0 -socket 52255
+Running: xsim.dir/tb_latency_behav/xsimk.exe -simmode gui -wdb tb_latency_behav.wdb -simrunnum 0 -socket 50177
 Design successfully loaded
-Design Loading Memory Usage: 19180 KB (Peak: 19180 KB)
-Design Loading CPU Usage: 187 ms
+Design Loading Memory Usage: 19040 KB (Peak: 19040 KB)
+Design Loading CPU Usage: 77 ms

@@ -1,4 +1,2 @@
 Time resolution is 1 ps
-$finish called at time : 300 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-03-Latency/Testbench/tb_latency.v" Line 69
-The current simulation has finished. Please use 'restart' to begin a new simulation.
-$finish called at time : 300 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-03-Latency/Testbench/tb_latency.v" Line 69
+$finish called at time : 300 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-03-Latency/Testbench/tb_latency.v" Line 45

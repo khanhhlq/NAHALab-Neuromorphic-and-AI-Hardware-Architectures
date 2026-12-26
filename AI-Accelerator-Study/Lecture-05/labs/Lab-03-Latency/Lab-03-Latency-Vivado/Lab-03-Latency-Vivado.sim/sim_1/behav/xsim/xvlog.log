@@ -1,6 +1,0 @@
-INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-03-Latency/RTL/systolic_1_pe.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module systolic_1_pe
-INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-03-Latency/RTL/systolic_array_4x4.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module systolic_array_4x4
-INFO: [VRFC 10-2263] Analyzing Verilog file "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-05/labs/Lab-03-Latency/Testbench/tb_latency.v" into library xil_defaultlib
-INFO: [VRFC 10-311] analyzing module tb_latency
