@@ -1,4 +1,4 @@
-Running: xsim.dir/tb_gemm_4x8_behav/xsimk.exe -simmode gui -wdb tb_gemm_4x8_behav.wdb -simrunnum 0 -socket 63786
+Running: xsim.dir/tb_gemm_4x8_behav/xsimk.exe -simmode gui -wdb tb_gemm_4x8_behav.wdb -simrunnum 0 -socket 49245
 Design successfully loaded
-Design Loading Memory Usage: 19108 KB (Peak: 19108 KB)
-Design Loading CPU Usage: 186 ms
+Design Loading Memory Usage: 19188 KB (Peak: 19188 KB)
+Design Loading CPU Usage: 171 ms
