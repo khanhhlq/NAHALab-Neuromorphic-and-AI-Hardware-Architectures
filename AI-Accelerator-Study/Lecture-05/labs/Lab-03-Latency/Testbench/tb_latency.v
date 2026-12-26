@@ -5,65 +5,42 @@ module tb_latency;
     wire [3:0] valid_out;
     wire [127:0] psum_out;
     wire signed [31:0] col0, col1, col2, col3;
-    assign {col3,col2,col1,col0} = psum_out;
-    always #5 clk = ~clk;
-
-    systolic_array_4x4 dut (
-        .clk(clk), .rst(rst), .weight_load(weight_load),
-        .weight_in(weight_in), .valid_in(valid_in),
-        .act_in(act_in), .valid_out(valid_out),
-        .psum_out(psum_out)
-    );
-
-    // Do tu hang A dau tien den ket qua thu 16.
-    integer cycle=0, count=0, first=0, latency=0;
-    integer start_ns=0, end_ns=0, tile, j;
+    integer tile, cycle=0, count=0, first=0, latency=0, start_ns=0, end_ns=0;
     reg pass=0, failed=0;
-    always @(posedge clk) begin
-        if (rst || weight_load) begin
-            cycle = 0;
-            count = 0;
-            first = 0;
-            latency = 0;
-        end else if (valid_in || (cycle > 0 && count < 16)) begin
-            if (cycle == 0) start_ns = $time;
-            cycle = cycle + 1;
-            #1; // Cho cac PE cap nhat.
-            if (count == 0 && |valid_out) first = cycle;
-            for (j=0; j<4; j=j+1)
-                if (valid_out[j]) count = count + 1;
-            if (count == 16) begin
-                end_ns = $time - 1;
-                latency = cycle;
-            end
-        end
-    end
+
+    always #5 clk = ~clk;
+    assign {col3,col2,col1,col0} = psum_out;
+    systolic_array_4x4 dut(clk, rst, weight_load, valid_in,
+                           weight_in, act_in, valid_out, psum_out);
 
     initial begin
-        @(negedge clk);
-        rst = 0;
+        @(negedge clk) rst = 0;
         for (tile=0; tile<2; tile=tile+1) begin
-            // Nap I, sau do 2I.
+            // Nap 4 hang trong so, tu duoi len.
             weight_load = 1;
-            weight_in = (tile+1) << 24;
-            repeat (4) begin
-                @(negedge clk);
-                weight_in = weight_in >> 8;
-            end
+            weight_in = tile ? 32'h02000000 : 32'h01000000;
+            @(posedge clk) {cycle, count, first, latency} = 0;
+            repeat (4) @(negedge clk) weight_in = weight_in >> 8;
             weight_load = 0;
 
-            // Cap bon hang A, sau do cho du 16 ket qua.
-            valid_in = 1;
+            // Gui 4 hang A, tiep tuc dem den khi du 16 ket qua.
             act_in = tile ? 32'h01010101 : 32'h04030201;
-            repeat (4) begin
+            while (count < 16 && cycle < 20) begin
+                valid_in = cycle < 4;
+                @(posedge clk);
+                if (cycle == 0) start_ns = $time;
+                cycle = cycle + 1;
+                #1; // Cho PE cap nhat.
+                if (first == 0 && valid_out != 0) first = cycle;
+                count = count + valid_out[0] + valid_out[1] + valid_out[2] + valid_out[3];
+                if (count == 16) begin
+                    latency = cycle;
+                    end_ns = $time - 1;
+                end
                 @(negedge clk);
-                act_in = act_in + 32'h01010101;
+                act_in = (cycle < 4) ? act_in + 32'h01010101 : 0;
             end
-            valid_in = 0;
-            act_in = 0;
-            while (count < 16 && cycle < 20) @(negedge clk);
-            if (first != 4 || latency != 10 || count != 16)
-                failed = 1;
+            if (first !== 4 || latency !== 10 || count !== 16) failed = 1;
         end
         pass = !failed;
         #10 $finish;
