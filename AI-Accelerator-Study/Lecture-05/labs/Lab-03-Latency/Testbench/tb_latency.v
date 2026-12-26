@@ -10,8 +10,7 @@ module tb_latency;
 
     always #5 clk = ~clk;
     assign {col3,col2,col1,col0} = psum_out;
-    systolic_array_4x4 dut(clk, rst, weight_load, valid_in,
-                           weight_in, act_in, valid_out, psum_out);
+    systolic_array_4x4 dut(clk, rst, weight_load, valid_in, weight_in, act_in, valid_out, psum_out);
 
     initial begin
         @(negedge clk) rst = 0;
