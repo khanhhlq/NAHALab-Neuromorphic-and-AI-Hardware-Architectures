@@ -1,0 +1,341 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 18-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec 29 21:42:34 2026
+# Process ID         : 24652
+# Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado.runs/synth_1
+# Command line       : vivado.exe -log conv2d_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source conv2d_top.tcl
+# Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado.runs/synth_1/conv2d_top.vds
+# Journal file       : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado.runs/synth_1\vivado.jou
+# Running On         : KHANHLQ
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics        
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14286 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 32540 MB
+# Available Virtual  : 8886 MB
+#-----------------------------------------------------------
+source conv2d_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:11 . Memory (MB): peak = 588.902 ; gain = 270.969
+Command: synth_design -top conv2d_top -part xc7z045ffg900-2
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z045'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z045'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 24036
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1167.477 ; gain = 570.633
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'conv2d_top' [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_top.v:2]
+INFO: [Synth 8-6157] synthesizing module 'conv2d_controller' [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_controller.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'conv2d_controller' (0#1) [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_controller.v:2]
+INFO: [Synth 8-6157] synthesizing module 'im2col' [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/im2col.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'im2col' (0#1) [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/im2col.v:2]
+INFO: [Synth 8-6157] synthesizing module 'conv2d_memory' [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_memory.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'conv2d_memory' (0#1) [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_memory.v:2]
+INFO: [Synth 8-6157] synthesizing module 'systolic_array_4x4' [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/systolic_array_4x4.v:3]
+INFO: [Synth 8-6157] synthesizing module 'systolic_1_pe' [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/systolic_1_pe.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'systolic_1_pe' (0#1) [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/systolic_1_pe.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'systolic_array_4x4' (0#1) [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/systolic_array_4x4.v:3]
+INFO: [Synth 8-6157] synthesizing module 'conv2d_accumulator' [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_accumulator.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'conv2d_accumulator' (0#1) [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_accumulator.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'conv2d_top' (0#1) [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_top.v:2]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1291.453 ; gain = 694.609
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1291.453 ; gain = 694.609
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z045ffg900-2
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z045ffg900-2
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1291.453 ; gain = 694.609
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'conv2d_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                               00 |                               00
+                    LOAD |                               01 |                               01
+                    CALC |                               10 |                               10
+                   DRAIN |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'conv2d_controller'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1291.453 ; gain = 694.609
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 4     
+	   2 Input    8 Bit       Adders := 10    
+	   2 Input    4 Bit       Adders := 2     
+	   2 Input    3 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 2     
++---Registers : 
+	               32 Bit    Registers := 9     
+	               24 Bit    Registers := 1     
+	               16 Bit    Registers := 1     
+	                8 Bit    Registers := 55    
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 3     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 19    
++---RAMs : 
+	              16K Bit	(512 X 32 bit)          RAMs := 4     
+	               2K Bit	(256 X 8 bit)          RAMs := 1     
+	              576 Bit	(72 X 8 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 5     
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 10    
+	   4 Input    8 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 3     
+	   4 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 2     
+	   4 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 10    
+	   4 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 900 (col length:140)
+BRAMs: 1090 (col length: RAMB18 140 RAMB36 70)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1613.145 ; gain = 1016.301
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|conv2d_top  | u_mem/X_reg           | 256 x 8(READ_FIRST)    | W |   | 256 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|conv2d_top  | u_mem/W_reg           | 72 x 8(READ_FIRST)     | W |   | 72 x 8(WRITE_FIRST)    |   | R | Port A and B     | 1      | 0      | 
+|conv2d_top  | u_acc/bank[0].ram_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|conv2d_top  | u_acc/bank[1].ram_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|conv2d_top  | u_acc/bank[3].ram_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|conv2d_top  | u_acc/bank[2].ram_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
++------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1613.145 ; gain = 1016.301
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object            | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|conv2d_top  | u_mem/X_reg           | 256 x 8(READ_FIRST)    | W |   | 256 x 8(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|conv2d_top  | u_mem/W_reg           | 72 x 8(READ_FIRST)     | W |   | 72 x 8(WRITE_FIRST)    |   | R | Port A and B     | 1      | 0      | 
+|conv2d_top  | u_acc/bank[0].ram_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|conv2d_top  | u_acc/bank[1].ram_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|conv2d_top  | u_acc/bank[3].ram_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
+|conv2d_top  | u_acc/bank[2].ram_reg | 512 x 32(READ_FIRST)   | W | R | 512 x 32(WRITE_FIRST)  |   | R | Port A and B     | 0      | 1      | 
++------------+-----------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance u_mem/X_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_mem/W_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_acc/bank[0].ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_acc/bank[0].ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_acc/bank[1].ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_acc/bank[1].ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_acc/bank[3].ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_acc/bank[3].ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_acc/bank[2].ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance u_acc/bank[2].ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1621.785 ; gain = 1024.941
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1868.047 ; gain = 1271.203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1868.047 ; gain = 1271.203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 1868.047 ; gain = 1271.203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1868.047 ; gain = 1271.203
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1870.027 ; gain = 1273.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1870.027 ; gain = 1273.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+---------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                              | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+---------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|conv2d_top  | u_array/row[3].skew.act_delay_reg[23] | 3      | 8     | NO           | NO                 | YES               | 8      | 0       | 
++------------+---------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY4   |   290|
+|3     |LUT1     |    18|
+|4     |LUT2     |   600|
+|5     |LUT3     |   144|
+|6     |LUT4     |   424|
+|7     |LUT5     |   252|
+|8     |LUT6     |   521|
+|9     |RAMB18E1 |     2|
+|10    |RAMB36E1 |     4|
+|11    |SRL16E   |     8|
+|12    |FDRE     |   781|
+|13    |FDSE     |     2|
+|14    |IBUF     |    47|
+|15    |OBUF     |    33|
++------+---------+------+
+
+Report Instance Areas: 
++------+-----------------------+-------------------+------+
+|      |Instance               |Module             |Cells |
++------+-----------------------+-------------------+------+
+|1     |top                    |                   |  3127|
+|2     |  u_acc                |conv2d_accumulator |   284|
+|3     |  u_array              |systolic_array_4x4 |  2428|
+|4     |    \row[0].col[0].pe  |systolic_1_pe      |   147|
+|5     |    \row[0].col[1].pe  |systolic_1_pe_0    |   147|
+|6     |    \row[0].col[2].pe  |systolic_1_pe_1    |   147|
+|7     |    \row[0].col[3].pe  |systolic_1_pe_2    |   127|
+|8     |    \row[1].col[0].pe  |systolic_1_pe_3    |   183|
+|9     |    \row[1].col[1].pe  |systolic_1_pe_4    |   157|
+|10    |    \row[1].col[2].pe  |systolic_1_pe_5    |   157|
+|11    |    \row[1].col[3].pe  |systolic_1_pe_6    |   122|
+|12    |    \row[2].col[0].pe  |systolic_1_pe_7    |   185|
+|13    |    \row[2].col[1].pe  |systolic_1_pe_8    |   159|
+|14    |    \row[2].col[2].pe  |systolic_1_pe_9    |   159|
+|15    |    \row[2].col[3].pe  |systolic_1_pe_10   |   124|
+|16    |    \row[3].col[0].pe  |systolic_1_pe_11   |   170|
+|17    |    \row[3].col[1].pe  |systolic_1_pe_12   |   144|
+|18    |    \row[3].col[2].pe  |systolic_1_pe_13   |   144|
+|19    |    \row[3].col[3].pe  |systolic_1_pe_14   |   110|
+|20    |  u_ctrl               |conv2d_controller  |   143|
+|21    |  u_im2col             |im2col             |     4|
+|22    |  u_mem                |conv2d_memory      |    55|
++------+-----------------------+-------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1870.027 ; gain = 1273.184
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1870.027 ; gain = 1273.184
+Synthesis Optimization Complete : Time (s): cpu = 00:00:23 ; elapsed = 00:00:26 . Memory (MB): peak = 1870.027 ; gain = 1273.184
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.020 . Memory (MB): peak = 1882.090 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 296 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2012.590 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 4de65dbb
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+38 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:27 ; elapsed = 00:00:31 . Memory (MB): peak = 2013.621 ; gain = 1424.719
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2013.621 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado.runs/synth_1/conv2d_top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file conv2d_top_utilization_synth.rpt -pb conv2d_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 29 21:43:21 2026...

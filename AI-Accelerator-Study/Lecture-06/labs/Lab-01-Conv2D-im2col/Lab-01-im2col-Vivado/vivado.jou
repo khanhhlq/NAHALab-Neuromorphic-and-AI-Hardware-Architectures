@@ -1,0 +1,36 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec 29 21:18:08 2026
+# Process ID         : 26804
+# Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent22468 D:\NAHALab-Neuromorphic-and-AI-Hardware-Architectures\AI-Accelerator-Study\Lecture-06\labs\Lab-01-Conv2D-im2col\Lab-01-im2col-Vivado\Lab-01-im2col-Vivado.xpr
+# Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/vivado.log
+# Journal file       : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado\vivado.jou
+# Running On         : KHANHLQ
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics        
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14286 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 32540 MB
+# Available Virtual  : 11400 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado.xpr
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+update_compile_order -fileset sources_1
+open_run synth_1 -name synth_1
+report_utilization -hierarchical_min_primitive_count 50 -name utilization_1
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+wait_on_run synth_1
+refresh_design
+report_utilization -hierarchical_min_primitive_count 50 -name utilization

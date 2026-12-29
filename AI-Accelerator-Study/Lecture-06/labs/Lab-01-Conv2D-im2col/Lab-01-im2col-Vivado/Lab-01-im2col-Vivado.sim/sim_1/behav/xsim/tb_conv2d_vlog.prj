@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "C:/AMDDesignTools/2026.1/Vivado/data/rsb/busdef" \
+"../../../../../../RTL/conv2d_accumulator.v" \
+"../../../../../../RTL/conv2d_controller.v" \
+"../../../../../../RTL/conv2d_memory.v" \
+"../../../../../../RTL/conv2d_top.v" \
+"../../../../../../RTL/im2col.v" \
+"../../../../../../RTL/systolic_1_pe.v" \
+"../../../../../../RTL/systolic_array_4x4.v" \
+"../../../../../../Testbench/tb_conv2d.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

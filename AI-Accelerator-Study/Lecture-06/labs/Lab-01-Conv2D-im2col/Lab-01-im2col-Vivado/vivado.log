@@ -1,0 +1,92 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 18-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec 29 21:18:08 2026
+# Process ID         : 26804
+# Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent22468 D:\NAHALab-Neuromorphic-and-AI-Hardware-Architectures\AI-Accelerator-Study\Lecture-06\labs\Lab-01-Conv2D-im2col\Lab-01-im2col-Vivado\Lab-01-im2col-Vivado.xpr
+# Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/vivado.log
+# Journal file       : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado\vivado.jou
+# Running On         : KHANHLQ
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics        
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14286 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 32540 MB
+# Available Virtual  : 11400 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado.xpr
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado'
+WARNING: [Board 49-91] Board repository path 'D:/SoC_MRI/board_files/pynq-supported-board-file-master/pynq-z2/A.0' does not exist, it will not be used to search board files.
+INFO: [Project 1-313] Project file moved from 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado.gen/sources_1'.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/conv2d_accumulator.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_accumulator.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/conv2d_controller.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_controller.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/conv2d_memory.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_memory.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/im2col.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/im2col.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/systolic_1_pe.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/systolic_1_pe.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/systolic_array_4x4.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/systolic_array_4x4.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/conv2d_top.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_top.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Testbench/tb_conv2d.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Testbench/tb_conv2d.v' instead.
+Scanning sources...
+Finished scanning sources
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/conv2d_accumulator.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_accumulator.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/conv2d_controller.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_controller.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/conv2d_memory.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_memory.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/im2col.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/im2col.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/systolic_1_pe.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/systolic_1_pe.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/systolic_array_4x4.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/systolic_array_4x4.v' instead.
+WARNING: [Project 1-312] File not found as 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/RTL/conv2d_top.v'; using path 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/RTL/conv2d_top.v' instead.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+open_project: Time (s): cpu = 00:00:30 ; elapsed = 00:00:14 . Memory (MB): peak = 1762.203 ; gain = 362.316
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+[Tue Dec 29 21:18:37 2026] Launched synth_1...
+Run output will be captured here: D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado.runs/synth_1/runme.log
+update_compile_order -fileset sources_1
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7z045ffg900-2
+INFO: [Device 21-403] Loading part xc7z045ffg900-2
+INFO: [Project 1-5699] Read binary netlist with skipMacroContent - 1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.543 . Memory (MB): peak = 2112.461 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 11476 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+WARNING: [Netlist 29-101] Netlist 'conv2d_top' is not ideal for floorplanning, since the cellview 'conv2d_accumulator' contains a large number of primitives.  Please consider enabling hierarchy in synthesis if you want to do floorplanning.
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.076 . Memory (MB): peak = 2243.656 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 18 instances were transformed.
+  RAM64M => RAM64M (RAMD64E(x4)): 18 instances
+
+open_run: Time (s): cpu = 00:00:55 ; elapsed = 00:00:35 . Memory (MB): peak = 2749.543 ; gain = 977.695
+report_utilization -hierarchical_min_primitive_count 50 -name utilization_1
+reset_run synth_1
+launch_runs synth_1 -jobs 8
+[Tue Dec 29 21:42:32 2026] Launched synth_1...
+Run output will be captured here: D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-06/labs/Lab-01-Conv2D-im2col/Lab-01-im2col-Vivado/Lab-01-im2col-Vivado.runs/synth_1/runme.log
+refresh_design
+INFO: [Project 1-5699] Read binary netlist with skipMacroContent - 1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 4717.289 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 296 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2026.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+refresh_design: Time (s): cpu = 00:00:13 ; elapsed = 00:00:07 . Memory (MB): peak = 4717.289 ; gain = 0.000
+report_utilization -hierarchical_min_primitive_count 50 -name utilization
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 29 21:47:34 2026...
