@@ -1,0 +1,151 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 18-aug-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec 30 12:19:29 2026
+# Process ID         : 9060
+# Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent3692 D:\NAHALab-Neuromorphic-and-AI-Hardware-Architectures\AI-Accelerator-Study\Lecture-08\labs\lab-02-UART\lab-02-UART-Vivado\lab-02-UART-Vivado.xpr
+# Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/vivado.log
+# Journal file       : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado\vivado.jou
+# Running On         : KHANHLQ
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics        
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14286 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 32540 MB
+# Available Virtual  : 9594 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.xpr
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado'
+WARNING: [Board 49-91] Board repository path 'D:/SoC_MRI/board_files/pynq-supported-board-file-master/pynq-z2/A.0' does not exist, it will not be used to search board files.
+INFO: [Project 1-313] Project file moved from 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART' since last save.
+WARNING: [filemgmt 56-2] Board Part Repository Path: Could not find the directory 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/SoC_MRI/board_files/pynq-supported-board-file-master/pynq-z2/A.0', nor could it be found using path 'D:/SoC_MRI/board_files/pynq-supported-board-file-master/pynq-z2/A.0'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+open_project: Time (s): cpu = 00:00:32 ; elapsed = 00:00:14 . Memory (MB): peak = 1757.297 ; gain = 347.660
+open_bd_design {D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd}
+Reading block design file <D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd>...
+Adding component instance block -- xilinx.com:ip:processing_system7:5.5 - processing_system7_0
+Successfully read diagram <design_1> from block design file <D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd>
+open_bd_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:07 . Memory (MB): peak = 1874.715 ; gain = 117.418
+update_compile_order -fileset sources_1
+report_ip_status -name ip_status 
+add_files -norecurse D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/RTL/uart_echo.v
+update_compile_order -fileset sources_1
+create_bd_cell -type module -reference uart_echo uart_echo_0
+WARNING: [IP_Flow 19-587] [HDL Parser] HDL port or parameter 'cnt' has a dependency on the module local parameter or undefined parameter 'N'.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'resetn' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'resetn': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 'clk': Added interface parameter 'ASSOCIATED_RESET' with value 'resetn'.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+WARNING: [IP_Flow 19-11770] Clock interface 'clk' has no FREQ_HZ parameter.
+set_property location {0.5 -140 -241} [get_bd_cells uart_echo_0]
+set_property location {1.5 -52 -223} [get_bd_cells uart_echo_0]
+set_property location {2.5 551 -208} [get_bd_cells uart_echo_0]
+regenerate_bd_layout
+set_property location {1.5 514 158} [get_bd_cells uart_echo_0]
+set_property location {0.5 -119 160} [get_bd_cells processing_system7_0]
+set_property location {1 -11 144} [get_bd_cells processing_system7_0]
+connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins uart_echo_0/clk]
+connect_bd_net [get_bd_pins processing_system7_0/UART0_TX] [get_bd_pins uart_echo_0/rx]
+WARNING: [BD 41-1306] The connection to interface pin </processing_system7_0/UART0_TX> is being overridden by the user with net <processing_system7_0_UART0_TX>. This pin will not be connected as a part of interface connection <UART_0>, and might not recreate the connectivity as expected using the writ_bd_tcl command.
+connect_bd_net [get_bd_pins processing_system7_0/UART0_RX] [get_bd_pins uart_echo_0/tx]
+WARNING: [BD 41-1306] The connection to interface pin </processing_system7_0/UART0_RX> is being overridden by the user with net <uart_echo_0_tx>. This pin will not be connected as a part of interface connection <UART_0>, and might not recreate the connectivity as expected using the writ_bd_tcl command.
+connect_bd_net [get_bd_pins uart_echo_0/resetn] [get_bd_pins processing_system7_0/FCLK_RESET0_N]
+regenerate_bd_layout
+report_ip_status -name ip_status 
+validate_bd_design
+WARNING: [BD 5-700] No address spaces matched 'get_bd_addr_spaces -of_objects /processing_system7_0 -filter {path == /processing_system7_0/Data}'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_objects {}'
+CRITICAL WARNING: [BD 41-1348] Reset pin /uart_echo_0/resetn (associated clock /uart_echo_0/clk) is connected to asynchronous reset source /processing_system7_0/FCLK_RESET0_N.
+This may prevent design from meeting timing. Please add Processor System Reset module to create a reset that is synchronous to the associated clock source /processing_system7_0/FCLK_CLK0.
+validate_bd_design -force
+WARNING: [BD 5-700] No address spaces matched 'get_bd_addr_spaces -of_objects /processing_system7_0 -filter {path == /processing_system7_0/Data}'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_objects {}'
+CRITICAL WARNING: [BD 41-1348] Reset pin /uart_echo_0/resetn (associated clock /uart_echo_0/clk) is connected to asynchronous reset source /processing_system7_0/FCLK_RESET0_N.
+This may prevent design from meeting timing. Please add Processor System Reset module to create a reset that is synchronous to the associated clock source /processing_system7_0/FCLK_CLK0.
+validate_bd_design -force
+WARNING: [BD 5-700] No address spaces matched 'get_bd_addr_spaces -of_objects /processing_system7_0 -filter {path == /processing_system7_0/Data}'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_objects {}'
+CRITICAL WARNING: [BD 41-1348] Reset pin /uart_echo_0/resetn (associated clock /uart_echo_0/clk) is connected to asynchronous reset source /processing_system7_0/FCLK_RESET0_N.
+This may prevent design from meeting timing. Please add Processor System Reset module to create a reset that is synchronous to the associated clock source /processing_system7_0/FCLK_CLK0.
+delete_bd_objs [get_bd_nets processing_system7_0_FCLK_RESET0_N]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:proc_sys_reset:5.0 proc_sys_reset_0
+endgroup
+regenerate_bd_layout
+startgroup
+apply_bd_automation -rule xilinx.com:bd_rule:board -config { Board_Interface {Custom} Manual_Source {Auto}}  [get_bd_pins proc_sys_reset_0/ext_reset_in]
+INFO: [board_rule 100-100] set_property CONFIG.USE_BOARD_FLOW true [get_bd_cells /proc_sys_reset_0]
+INFO: [board_rule 100-100] set_property CONFIG.RESET_BOARD_INTERFACE Custom [get_bd_cells /proc_sys_reset_0]
+apply_bd_automation -rule xilinx.com:bd_rule:clkrst -config { Clk {/processing_system7_0/FCLK_CLK0 (50 MHz)} Freq {50} Ref_Clk0 {} Ref_Clk1 {} Ref_Clk2 {}}  [get_bd_pins proc_sys_reset_0/slowest_sync_clk]
+endgroup
+regenerate_bd_layout
+validate_bd_design
+WARNING: [BD 5-700] No address spaces matched 'get_bd_addr_spaces -of_objects /processing_system7_0/FCLK_RESET0_N -filter {path == /processing_system7_0/Data}'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_objects /processing_system7_0/FCLK_RESET0_N'
+CRITICAL WARNING: [BD 41-759] The input pins (listed below) are either not connected or do not have a source port, and they don't have a tie-off specified. These pins are tied-off to all 0's to avoid error in Implementation flow.
+Please check your design and connect them as needed: 
+/uart_echo_0/resetn
+
+validate_bd_design -force
+WARNING: [BD 5-700] No address spaces matched 'get_bd_addr_spaces -of_objects /processing_system7_0/FCLK_RESET0_N -filter {path == /processing_system7_0/Data}'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_objects /processing_system7_0/FCLK_RESET0_N'
+CRITICAL WARNING: [BD 41-759] The input pins (listed below) are either not connected or do not have a source port, and they don't have a tie-off specified. These pins are tied-off to all 0's to avoid error in Implementation flow.
+Please check your design and connect them as needed: 
+/uart_echo_0/resetn
+
+connect_bd_net [get_bd_pins uart_echo_0/resetn] [get_bd_pins proc_sys_reset_0/peripheral_aresetn]
+regenerate_bd_layout
+validate_bd_design
+WARNING: [BD 5-700] No address spaces matched 'get_bd_addr_spaces -of_objects /processing_system7_0/FCLK_RESET0_N -filter {path == /processing_system7_0/Data}'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_objects /processing_system7_0/FCLK_RESET0_N'
+validate_bd_design -force
+WARNING: [BD 5-700] No address spaces matched 'get_bd_addr_spaces -of_objects /processing_system7_0/FCLK_RESET0_N -filter {path == /processing_system7_0/Data}'
+WARNING: [BD 5-699] No address segments matched 'get_bd_addr_segs -of_objects /processing_system7_0/FCLK_RESET0_N'
+make_wrapper -files [get_files D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd] -top
+INFO: [BD 41-1662] The design 'design_1.bd' is already validated. Therefore parameter propagation will not be re-run.
+Wrote  : <D:\NAHALab-Neuromorphic-and-AI-Hardware-Architectures\AI-Accelerator-Study\Lecture-08\labs\lab-02-UART\lab-02-UART-Vivado\lab-02-UART-Vivado.srcs\sources_1\bd\design_1\design_1.bd> 
+Wrote  : <D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/ui/bd_1f5defd0.ui> 
+Verilog Output written to : d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/synth/design_1.v
+Verilog Output written to : d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/sim/design_1.v
+Verilog Output written to : d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+make_wrapper: Time (s): cpu = 00:00:02 ; elapsed = 00:00:14 . Memory (MB): peak = 2049.914 ; gain = 0.000
+add_files -norecurse d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+set_property synth_checkpoint_mode None [get_files  D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd]
+generate_target all [get_files  D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd]
+INFO: [BD 41-1662] The design 'design_1.bd' is already validated. Therefore parameter propagation will not be re-run.
+Verilog Output written to : d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/synth/design_1.v
+Verilog Output written to : d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/sim/design_1.v
+Verilog Output written to : d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block processing_system7_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block uart_echo_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block proc_sys_reset_0 .
+Exporting to file d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/hw_handoff/design_1.hwh
+Generated Hardware Definition File d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/synth/design_1.hwdef
+INFO: [BD 41-3262] Generated VHDL Instantiation Template file d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/design_1.vho
+INFO: [BD 41-3262] Generated Verilog Instantiation Template file d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/design_1.veo
+INFO: [BD 41-3262] Generated System Verilog Instantiation Template file d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/design_1_sv.sveo
+generate_target: Time (s): cpu = 00:00:27 ; elapsed = 00:00:27 . Memory (MB): peak = 2658.973 ; gain = 0.000
+export_ip_user_files -of_objects [get_files D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+export_simulation -lib_map_path [list {modelsim=D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.cache/compile_simlib/modelsim} {questa=D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.cache/compile_simlib/questa} {riviera=D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.cache/compile_simlib/riviera} {activehdl=D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.cache/compile_simlib/activehdl}] -of_objects [get_files D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd] -directory D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.ip_user_files/sim_scripts -ip_user_files_dir D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.ip_user_files -ipstatic_source_dir D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.ip_user_files/ipstatic -use_ip_compiled_libs -force -quiet
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Wed Dec 30 12:30:43 2026] Launched synth_1...
+Run output will be captured here: D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.runs/synth_1/runme.log
+[Wed Dec 30 12:30:43 2026] Launched impl_1...
+Run output will be captured here: D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.runs/impl_1/runme.log

@@ -1,0 +1,73 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Wed Dec 30 12:19:29 2026
+# Process ID         : 9060
+# Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent3692 D:\NAHALab-Neuromorphic-and-AI-Hardware-Architectures\AI-Accelerator-Study\Lecture-08\labs\lab-02-UART\lab-02-UART-Vivado\lab-02-UART-Vivado.xpr
+# Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/vivado.log
+# Journal file       : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado\vivado.jou
+# Running On         : KHANHLQ
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7735HS with Radeon Graphics        
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 14286 MB
+# Swap memory        : 18253 MB
+# Total Virtual      : 32540 MB
+# Available Virtual  : 9594 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.xpr
+open_bd_design {D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd}
+update_compile_order -fileset sources_1
+report_ip_status -name ip_status 
+add_files -norecurse D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/RTL/uart_echo.v
+update_compile_order -fileset sources_1
+create_bd_cell -type module -reference uart_echo uart_echo_0
+set_property location {0.5 -140 -241} [get_bd_cells uart_echo_0]
+set_property location {1.5 -52 -223} [get_bd_cells uart_echo_0]
+set_property location {2.5 551 -208} [get_bd_cells uart_echo_0]
+regenerate_bd_layout
+set_property location {1.5 514 158} [get_bd_cells uart_echo_0]
+set_property location {0.5 -119 160} [get_bd_cells processing_system7_0]
+set_property location {1 -11 144} [get_bd_cells processing_system7_0]
+connect_bd_net [get_bd_pins processing_system7_0/FCLK_CLK0] [get_bd_pins uart_echo_0/clk]
+connect_bd_net [get_bd_pins processing_system7_0/UART0_TX] [get_bd_pins uart_echo_0/rx]
+connect_bd_net [get_bd_pins processing_system7_0/UART0_RX] [get_bd_pins uart_echo_0/tx]
+connect_bd_net [get_bd_pins uart_echo_0/resetn] [get_bd_pins processing_system7_0/FCLK_RESET0_N]
+regenerate_bd_layout
+report_ip_status -name ip_status 
+validate_bd_design
+validate_bd_design -force
+validate_bd_design -force
+delete_bd_objs [get_bd_nets processing_system7_0_FCLK_RESET0_N]
+startgroup
+create_bd_cell -type ip -vlnv xilinx.com:ip:proc_sys_reset:5.0 proc_sys_reset_0
+endgroup
+regenerate_bd_layout
+startgroup
+apply_bd_automation -rule xilinx.com:bd_rule:board -config { Board_Interface {Custom} Manual_Source {Auto}}  [get_bd_pins proc_sys_reset_0/ext_reset_in]
+apply_bd_automation -rule xilinx.com:bd_rule:clkrst -config { Clk {/processing_system7_0/FCLK_CLK0 (50 MHz)} Freq {50} Ref_Clk0 {} Ref_Clk1 {} Ref_Clk2 {}}  [get_bd_pins proc_sys_reset_0/slowest_sync_clk]
+endgroup
+regenerate_bd_layout
+validate_bd_design
+validate_bd_design -force
+connect_bd_net [get_bd_pins uart_echo_0/resetn] [get_bd_pins proc_sys_reset_0/peripheral_aresetn]
+regenerate_bd_layout
+validate_bd_design
+validate_bd_design -force
+make_wrapper -files [get_files D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd] -top
+add_files -norecurse d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+set_property synth_checkpoint_mode None [get_files  D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd]
+generate_target all [get_files  D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd]
+export_ip_user_files -of_objects [get_files D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd] -no_script -sync -force -quiet
+export_simulation -lib_map_path [list {modelsim=D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.cache/compile_simlib/modelsim} {questa=D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.cache/compile_simlib/questa} {riviera=D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.cache/compile_simlib/riviera} {activehdl=D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.cache/compile_simlib/activehdl}] -of_objects [get_files D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.srcs/sources_1/bd/design_1/design_1.bd] -directory D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.ip_user_files/sim_scripts -ip_user_files_dir D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.ip_user_files -ipstatic_source_dir D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-08/labs/lab-02-UART/lab-02-UART-Vivado/lab-02-UART-Vivado.ip_user_files/ipstatic -use_ip_compiled_libs -force -quiet
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+wait_on_run impl_1
