@@ -10,7 +10,7 @@
 #include <signal.h>
 #include <time.h>
 
-#include "deviceTree/FPGA_Driver.c"
+#include "../deviceTree/FPGA_Driver.c"
 
 #define LED_OFF 0x00u
 #define LED_ON  0x0Fu

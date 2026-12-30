@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_latency_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_latency" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="75,412.584 ns"></ZoomStartTime>
+      <ZoomEndTime time="76,035.585 ns"></ZoomEndTime>
+      <Cursor1Time time="75,600.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="174"></NameColumnWidth>
+      <ValueColumnWidth column_width="93"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="25" />
+   <wave_markers>
+      <marker time="3250000" label="" />
+      <marker time="27800000" label="" />
+      <marker time="28700000" label="" />
+   </wave_markers>
+   <wvobject fp_name="/tb_latency/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/start" type="logic">
+      <obj_property name="ElementShortName">start</obj_property>
+      <obj_property name="ObjectShortName">start</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/input_we" type="logic">
+      <obj_property name="ElementShortName">input_we</obj_property>
+      <obj_property name="ObjectShortName">input_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/weight_we" type="logic">
+      <obj_property name="ElementShortName">weight_we</obj_property>
+      <obj_property name="ObjectShortName">weight_we</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/output_ready" type="logic">
+      <obj_property name="ElementShortName">output_ready</obj_property>
+      <obj_property name="ObjectShortName">output_ready</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/output_data" type="array">
+      <obj_property name="ElementShortName">output_data[31:0]</obj_property>
+      <obj_property name="ObjectShortName">output_data[31:0]</obj_property>
+      <obj_property name="Radix">SIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/output_valid" type="logic">
+      <obj_property name="ElementShortName">output_valid</obj_property>
+      <obj_property name="ObjectShortName">output_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/done" type="logic">
+      <obj_property name="ElementShortName">done</obj_property>
+      <obj_property name="ObjectShortName">done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/count" type="array">
+      <obj_property name="ElementShortName">count[31:0]</obj_property>
+      <obj_property name="ObjectShortName">count[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/t0" type="array">
+      <obj_property name="ElementShortName">t0[31:0]</obj_property>
+      <obj_property name="ObjectShortName">t0[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/t1" type="array">
+      <obj_property name="ElementShortName">t1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">t1[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/t2" type="array">
+      <obj_property name="ElementShortName">t2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">t2[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/t3" type="array">
+      <obj_property name="ElementShortName">t3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">t3[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/conv_latency" type="array">
+      <obj_property name="ElementShortName">conv_latency[31:0]</obj_property>
+      <obj_property name="ObjectShortName">conv_latency[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/relu_latency" type="array">
+      <obj_property name="ElementShortName">relu_latency[31:0]</obj_property>
+      <obj_property name="ObjectShortName">relu_latency[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/pool_latency" type="array">
+      <obj_property name="ElementShortName">pool_latency[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pool_latency[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/first_latency" type="array">
+      <obj_property name="ElementShortName">first_latency[31:0]</obj_property>
+      <obj_property name="ObjectShortName">first_latency[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/drain_latency" type="array">
+      <obj_property name="ElementShortName">drain_latency[31:0]</obj_property>
+      <obj_property name="ObjectShortName">drain_latency[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/total_latency" type="array">
+      <obj_property name="ElementShortName">total_latency[31:0]</obj_property>
+      <obj_property name="ObjectShortName">total_latency[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/T" type="array">
+      <obj_property name="ElementShortName">T[31:0]</obj_property>
+      <obj_property name="ObjectShortName">T[31:0]</obj_property>
+      <obj_property name="Radix">UNSIGNEDDECRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/dut/conv_valid" type="logic">
+      <obj_property name="ElementShortName">conv_valid</obj_property>
+      <obj_property name="ObjectShortName">conv_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/dut/conv_done" type="logic">
+      <obj_property name="ElementShortName">conv_done</obj_property>
+      <obj_property name="ObjectShortName">conv_done</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/dut/relu_valid" type="logic">
+      <obj_property name="ElementShortName">relu_valid</obj_property>
+      <obj_property name="ObjectShortName">relu_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_latency/dut/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+</wave_config>

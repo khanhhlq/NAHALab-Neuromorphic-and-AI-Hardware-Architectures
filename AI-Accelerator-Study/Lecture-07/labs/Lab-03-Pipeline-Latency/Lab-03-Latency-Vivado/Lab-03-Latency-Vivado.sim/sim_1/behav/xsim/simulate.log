@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+$finish called at time : 75860 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-03-Pipeline-Latency/Testbench/tb_latency.v" Line 74
+$finish called at time : 75860 ns : File "D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-07/labs/Lab-03-Pipeline-Latency/Testbench/tb_latency.v" Line 74
+The simulator has terminated in an unexpected manner with exit code 1073807364.  Please review the simulation log (xsim.log) for details.
