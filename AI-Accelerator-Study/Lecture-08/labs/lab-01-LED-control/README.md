@@ -3,6 +3,8 @@
 **IC Design Research Lab | AI Accelerator Study**  
 **Lecture 08 – Zynq PS + PL & AXI Basics**
 
+[Lab report (PDF)](./docs/lab-01-LED-control.pdf) · [Editable report (Word)](./docs/lab-01-LED-control.docx)
+
 ## 1. Objective
 
 Control four LEDs on the ZC706 evaluation board from the ARM Cortex-A9 Processing System (PS) through a custom AXI4-Lite IP in the Programmable Logic (PL). The software accesses the IP registers through the Linux UIO interface using C or Python.
@@ -18,8 +20,6 @@ Control four LEDs on the ZC706 evaluation board from the ARM Cortex-A9 Processin
 </p>
 
 [Watch original video (MP4)](./docs/Video/LED_Blink_on_ZC706.mp4)
-
-The demonstration shows LED blinking on the ZC706 board. Click the link to open the recorded video.
 
 ## 3. System Architecture
 
@@ -40,172 +40,200 @@ The ARM Cortex-A9 application accesses the custom AXI4-Lite IP through Linux UIO
 | Python | Python 3.12.16 |
 | Bus interface | AXI4-Lite, 32-bit data |
 | Base address | `0x40000000` |
-| Address range | 64 KiB (`0x10000`) |
+| Address range | 64 KiB (`0x00010000`) |
 | UIO device name | `MY_IP` |
 | LED register offset | `0x00` |
 
-## 5. Directory Structure
+## 5. Choose your starting point
 
-```text
-lab-01-LED-control/
-├── Bitstream/      # FPGA configuration files
-├── docs/
-│   ├── Figures/
-│   └── Video/
-├── embedded-software/
-│   ├── C/
-│   ├── deviceTree/
-│   └── Python/
-├── Vivado/         # FPGA hardware design project
-└── README.md
+| What you have | Where to start |
+| --- | --- |
+| Supplied ZC706 design and BIN | Go to section 6.1. No Vivado build is required. |
+| Hardware changes | Open `Vivado/LED_Control.xpr`. Follow report sections 2–8 as needed, then convert the new bitstream below. |
+| Current PL design already loaded and UIO ready | Check the criteria in section 6.4 and switch to the lab account in section 6.7. |
+
+### Optional conversion on Windows (report section 9)
+
+Skip this step if [design_1_wrapper.bit.bin](./Bitstream/design_1_wrapper.bit.bin) matches your design. Otherwise, open PowerShell and adjust the example paths to your installation.
+
+```powershell
+cd "D:\NAHALab-Neuromorphic-and-AI-Hardware-Architectures\AI-Accelerator-Study\Lecture-08\labs\lab-01-LED-control\Bitstream"
+notepad bitstream.bif
 ```
 
-| Directory | Description |
-| --- | --- |
-| [Bitstream](./Bitstream/) | FPGA configuration files |
-| [C](./embedded-software/C/) | LED control using C |
-| [Figures](./docs/Figures/) | System architecture and LaTeX/TikZ source |
-| [Python](./embedded-software/Python/) | LED control using Python |
-| [Video](./docs/Video/) | Recorded LED blink demonstration |
-| [Vivado](./Vivado/) | Vivado hardware design project |
-| [deviceTree](./embedded-software/deviceTree/) | FPGA driver and Device Tree files |
-| [Documentation](./docs/) | Laboratory documentation |
-
-## 6. Running the demonstration on ZC706
-
-#### Optional host preparation — regenerate the bitstream
-
-The supplied BIN is ready to use. To regenerate it, open PowerShell in the lab's Bitstream folder. Check that bitstream.bif names the intended .bit file. Run the following command with the installed Bootgen path.
+Check that [bitstream.bif](./Bitstream/bitstream.bif) names the correct `.bit` file. Save it only if you changed the filename. Run Bootgen in the same folder.
 
 ```powershell
 & "C:\AMDDesignTools\2026.1\Vivado\bin\bootgen.bat" -image bitstream.bif -arch zynq -process_bitstream bin
 ```
 
-The BIF selects the input, -arch zynq selects Zynq-7000, and -process_bitstream bin generates the binary configuration file. Keep exactly one .bit.bin in the working directory. Renaming a .bit file does not convert it.
+Use the generated `.bit.bin` on the board. Keep the original `.bit` and BIF on the PC.
 
-### 6.1. Copy the files to the board with WinSCP
+## 6. Run the demonstration on ZC706
 
-Boot PetaLinux from the prepared SD card and wait for networking. Connect with WinSCP using the board IP and the nahlab01 account. Ask the instructor for credentials. Open the lab directory on the board, for example /home/nahlab01/Khanh/Lecture-08/lab-01-LED-control/.
+### 6.1. Transfer files with WinSCP
 
-1. From Bitstream/ on the PC, drag both design_1_wrapper.bit.bin and load_bitstream.sh into the lab directory on the board. Keep exactly one .bit.bin alongside the script.
-2. From the lab root on the PC, copy the entire embedded-software/ folder to the same destination.
+Boot PetaLinux from the SD card. Connect to the board with WinSCP as `nahlab01`. Ask the instructor for credentials. Replace `Khanh` with your personal folder name throughout.
 
-Check the right pane in WinSCP before continuing.
+Open or create `/home/nahlab01/Khanh/Lecture-08/lab-01-LED-control/` on the board. Copy only missing or updated files.
+
+1. Copy the BIN from [Bitstream](./Bitstream/).
+2. Copy the entire [embedded-software](./embedded-software/) folder, keeping its subdirectories together.
+3. Copy [load_bitstream.sh](./Bitstream/load_bitstream.sh) alongside the BIN. Preserve Linux line endings (LF).
+
+Check the destination in WinSCP. The script expects **exactly one** `.bit.bin` in its working directory.
 
 ```text
 lab-01-LED-control/
 ├── design_1_wrapper.bit.bin
 ├── load_bitstream.sh
 └── embedded-software/
+    ├── C/LED_Control.c
+    ├── deviceTree/
+    │   ├── FPGA_Driver.c
+    │   ├── my_ip.dts
+    │   └── my_ip.dtbo
+    └── Python/LED_Control.py
 ```
 
-### 6.2. Log in over SSH
+### 6.2. Log in and open the lab directory
 
-In PowerShell, use the board's current IP (example below). Ask the instructor for credentials.
+From PowerShell, use the current board IP.
 
 ```powershell
 ssh petalinux@192.168.50.87
 ```
 
-In the SSH session, switch to root for FPGA Manager and ConfigFS. Confirm the account and inspect any existing overlays. Start from a fresh boot with no active lab applications or overlays. Stop if an overlay is already present.
+In the SSH session, switch to root.
 
 ```sh
 sudo su
-whoami
-cat /sys/class/fpga_manager/fpga0/state
-ls /sys/kernel/config/device-tree/overlays/
 ```
 
-### 6.3. Configure the PL
-
-Adjust the example directory to your account. Run each block separately and stop on errors.
+From `/home/petalinux`, the first two commands take you to `/`. If already at `/`, run only the last line.
 
 ```sh
-cd /home/nahlab01/Khanh/Lecture-08/lab-01-LED-control
-pwd
-ls -l load_bitstream.sh *.bit.bin
+cd ..
+cd ..
+cd home/nahlab01/Khanh/Lecture-08/lab-01-LED-control/
 ```
 
-Confirm exactly one BIN and the script are listed. Choose exactly one of the following methods. Both use the converted .bit.bin file.
+### 6.3. Load the bitstream using one method
 
-#### Method A — Linux FPGA Manager shell script (recommended)
+Before reconfiguring the PL, stop applications and detach drivers using the previous design. If the intended design is already running, skip to section 6.4.
 
-The wildcard expands in the current directory. No filename argument is required.
+#### Method 1 — Linux FPGA Manager shell script
+
+The supplied script selects full configuration, copies the BIN to `/lib/firmware/` and writes its filename to FPGA Manager. Run it without arguments.
 
 ```sh
 sh load_bitstream.sh
 cat /sys/class/fpga_manager/fpga0/state
 ```
 
-The [script](./Bitstream/load_bitstream.sh) selects full configuration with flags set to 0, copies the BIN to /lib/firmware/, then writes its filename to the firmware attribute to request configuration. Check for errors and expect operating before continuing.
+Check for errors and confirm the state is `operating`.
 
-#### Method B — fpgautil (alternative)
+#### Method 2 — fpgautil
 
-Use this method only if fpgautil is available and you skipped Method A. Supply the actual BIN filename as shown in WinSCP. The -b option selects the bitstream file.
+Use the actual BIN filename with `-b`.
 
 ```sh
 fpgautil -b design_1_wrapper.bit.bin
-cat /sys/class/fpga_manager/fpga0/state
 ```
 
-Check that fpgautil reports successful loading and that the state is operating. After either method, proceed directly to section 6.4.
+Verify that FPGA Manager reports successful loading. The report recorded 188 ms for this run only.
 
-### 6.4. Apply the Device Tree overlay
+### 6.4. Decide what still needs setup
+
+- **Ready to run:** If the matching overlay is `applied`, UIO exposes `MY_IP` at `0x40000000` with size `0x00010000`, and group `nahlab01` has read/write access, go to section 6.7.
+- **Overlay already applied, UIO unverified:** Stay in the root shell and go to section 6.6.
+- **Overlay or UIO not configured:** Continue as root below. Having a DTBO file on disk does not mean the overlay is active.
+
+### 6.5. Prepare and apply the overlay
+
+From the lab directory, inspect the files.
 
 ```sh
 cd embedded-software/deviceTree/
-ls -d /proc/device-tree/amba_pl
-dtc -@ -I dts -O dtb -o my_ip.dtbo my_ip.dts
-modprobe uio_pdrv_genirq of_id=generic-uio
+ls
 ```
 
-Verify that the target bus exists. dtc compiles the DTS into a binary overlay with symbol support. modprobe requests the UIO platform driver for generic-uio. MY_IP uses memory-mapped registers without an interrupt.
+**Skip compilation** if the supplied [my_ip.dtbo](./embedded-software/deviceTree/my_ip.dtbo) matches the current design. If the DTBO is missing or outdated, compile [my_ip.dts](./embedded-software/deviceTree/my_ip.dts). See report section 12 only if you need to recreate the source.
+
+```sh
+dtc -@ -I dts -O dtb -o my_ip.dtbo my_ip.dts
+```
+
+Load the UIO driver and list the current overlays. This design uses memory-mapped registers without interrupts.
+
+```sh
+modprobe uio_pdrv_genirq of_id=generic-uio
+ls /sys/kernel/config/device-tree/overlays/
+```
+
+Run the next two commands **only if the list does not contain `my_ip`**.
 
 ```sh
 mkdir /sys/kernel/config/device-tree/overlays/my_ip
 cat my_ip.dtbo > /sys/kernel/config/device-tree/overlays/my_ip/dtbo
+```
+
+### 6.6. Verify MY_IP and grant access
+
+Check for `applied`, then identify the UIO devices.
+
+```sh
 cat /sys/kernel/config/device-tree/overlays/my_ip/status
-```
-
-mkdir creates the ConfigFS entry. Writing the DTBO applies it to the live tree. Expect applied, then check driver registration separately.
-
-### 6.5. Identify the actual UIO device
-
-```sh
 ls -l /dev/uio*
-for u in /sys/class/uio/uio*; do
-    [ -r "$u/name" ] || continue
-    echo "/dev/${u##*/}"
-    cat "$u/name" "$u/maps/map0/addr" "$u/maps/map0/size"
-done
+ls /sys/class/uio/
 ```
 
-For each device, read its name, physical base and mapping size. Identify the unique MY_IP at 0x40000000 with size 0x00010000 (64 KiB). Leading zeros may vary. Stop if the match is missing or ambiguous. Use the actual path in the prompt below. Grant the lab group read/write access only to that device.
+The report shows `uio0`. **Use the actual index** in the following commands. If several devices appear, inspect each one before changing permissions.
 
 ```sh
-printf 'MY_IP device path: '
-read -r dev
+cat /sys/class/uio/uio0/name
+cat /sys/class/uio/uio0/maps/map0/addr
+cat /sys/class/uio/uio0/maps/map0/size
 ```
 
+Confirm the name, address and size against section 6.4. Only grant access to the matching device. Skip the permission changes if it already shows `crw-rw----` with group `nahlab01`.
+
 ```sh
-chgrp nahlab01 "$dev"
-chmod 660 "$dev"
-ls -l "$dev"
+chgrp nahlab01 /dev/uio0
+chmod 660 /dev/uio0
+ls -l /dev/uio0
+```
+
+### 6.7. Switch to nahlab01
+
+Board 01 already has native GCC 13.3.0. If another board needs GCC for C, ask the administrator to follow report section 15.1 before leaving root. Python does not require GCC.
+
+If already logged in as `nahlab01`, skip both commands. Otherwise, leave the root shell opened with `sudo su` and switch from `petalinux` to the lab account.
+
+```sh
 exit
 su - nahlab01
 ```
 
-exit leaves the root shell. su starts a login shell in the lab user's home directory.
+Start either example from `/home/nahlab01`.
 
-### 6.6. Compile and run C
+### 6.8. Compile and run C (report sections 15–16)
 
 ```sh
 gcc --version
+```
+
+```sh
 cd Khanh/Lecture-08/lab-01-LED-control/embedded-software/C/
+```
+
+[LED_Control.c](./embedded-software/C/LED_Control.c) includes [FPGA_Driver.c](./embedded-software/deviceTree/FPGA_Driver.c), which finds the device by name and memory map, then calls `mmap()`. Skip compilation only if `main` was built for this board from the current sources.
+
+```sh
 gcc LED_Control.c -o main
 ```
 
-Check the native compiler and build main. LED_Control.c includes ../deviceTree/FPGA_Driver.c, which searches sysfs for the matching device and uses mmap() to access its registers.
+Run each command separately and observe the LEDs.
 
 ```sh
 ./main -n 0
@@ -214,14 +242,19 @@ Check the native compiler and build main. LED_Control.c includes ../deviceTree/F
 ./main -b
 ```
 
-Observe the four LEDs after each write. The low four bits are 0000, 0101 and 1111 respectively. Blink mode alternates 500 ms on and 500 ms off. Press Ctrl+C to stop.
+The first three commands write LED patterns `0000`, `0101` and `1111`. Blink mode alternates 500 ms on and 500 ms off. Press Ctrl+C to stop.
 
-### 6.7. Optional Python example
+### 6.9. Run Python (report section 17)
 
-Check the device path in LED_Control.py against the actual MY_IP device before running this separate example from the C directory.
+If coming from C, stop blink mode with Ctrl+C and run `cd` to return home. Check that `UIO_DEVICE` in [LED_Control.py](./embedded-software/Python/LED_Control.py) matches the verified device path.
 
 ```sh
-cd ../Python/
+cd Khanh/Lecture-08/lab-01-LED-control/embedded-software/Python/
 python3 --version
+```
+
+```sh
 python3 LED_Control.py
 ```
+
+Observe the same blink timing. Press Ctrl+C to stop.
