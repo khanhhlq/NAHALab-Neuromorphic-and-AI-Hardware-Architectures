@@ -1,6 +1,6 @@
 # Lab 01 – LED Control on ZC706
 
-**IC Design Research Lab | AI Accelerator Study**  
+**NAHALab-Neuromorphic & AI Hardware Architectures | AI Accelerator Study**  
 **Lecture 08 – Zynq PS + PL & AXI Basics**
 
 [Lab report (PDF)](./docs/lab-01-LED-control.pdf) · [Editable report (Word)](./docs/lab-01-LED-control.docx)
