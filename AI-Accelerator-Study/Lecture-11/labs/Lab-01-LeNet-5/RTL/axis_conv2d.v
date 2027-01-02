@@ -10,43 +10,45 @@ module axis_conv2d (
     output wire m_axis_tvalid, m_axis_tlast,
     input wire m_axis_tready
 );
-    // Packet: 64-bit mode, CHW pixels, W[K][4], zero pad to 8 bytes.
-    // 0: Conv1 channels 0..3; 1: Conv1 channels 4..5; 2: Conv2 group of 4.
-    localparam HEADER=0, RX=1, WRITE=2, START=3, WAIT_DONE=4,
-               READ=5, TX=6, DROP=7;
+    // Mode 0/1: Conv1 (4/2 kenh). Mode 2: Conv2 (4 kenh).
+    localparam HEADER=0, RX=1, START=2, WAIT_DONE=3, TX=4, DROP=5;
     reg [2:0] state;
-    reg conv2, two_channels, high_pair;
-    reg [9:0] pos;
-    reg [10:0] addr;
-    reg [63:0] buffer;
+    reg conv2, two_channels;
+    reg [7:0] word_idx;
+    reg [10:0] beat;
     wire done;
-    wire [10:0] pixels = conv2 ? 1176 : 784;
-    wire [10:0] payload = conv2 ? 1776 : 888;
-    wire [10:0] wa = addr - pixels;
-    wire last_word = addr == payload-8;
-    wire last_pair = two_channels || high_pair;
+
+    // Mot tu AXI gom 8 byte. Conv1 co 4 byte dem cuoi goi.
+    wire [7:0] image_words = conv2 ? 1176/8 : 784/8;
+    wire in_image = word_idx < image_words;
+    wire last_word = word_idx == (conv2 ? 222-1 : 111-1);
+    wire packet_ok = s_axis_tkeep==8'hff && s_axis_tlast==last_word;
+    wire write_en = state==RX && s_axis_tvalid && packet_ok && aresetn;
 
     assign s_axis_tready = aresetn && (state==HEADER || state==RX || state==DROP);
     assign m_axis_tvalid = aresetn && state==TX;
     assign m_axis_tkeep = 8'hff;
-    assign m_axis_tlast = m_axis_tvalid && last_pair && pos==(conv2 ? 99 : 783);
+    assign m_axis_tlast = m_axis_tvalid && beat==(conv2 ? 199 : two_channels ? 783 : 1567);
 
+    // BRAM doc tre mot nhip. Chi doc tu ke tiep khi DMA da nhan tu hien tai.
+    wire advance = m_axis_tvalid && m_axis_tready && !m_axis_tlast;
+    wire [10:0] fetch = beat + advance;
     conv2d_top u_conv2d (
         .clk(aclk), .rst(!aresetn), .start(state==START), .conv2(conv2),
-        .input_we(state==WRITE && addr<pixels),
-        .weight_we(state==WRITE && addr>=pixels && wa<(conv2 ? 600 : 100)),
-        .input_addr(addr), .weight_addr(wa[9:0]),
-        .input_data(buffer[7:0]), .weight_data(buffer[7:0]),
-        .read_pos(pos), .read_high(high_pair),
+        .input_we(write_en && in_image), .weight_we(write_en && !in_image),
+        .word_addr(in_image ? word_idx : word_idx-image_words),
+        .word_data(s_axis_tdata),
+        .read_pos(two_channels ? fetch[9:0] : fetch[10:1]),
+        .read_high(!two_channels && fetch[0]),
         .output_data(m_axis_tdata), .done(done)
     );
 
     always @(posedge aclk) begin
         if(!aresetn) begin
-            state<=HEADER; addr<=0; pos<=0; high_pair<=0; conv2<=0; two_channels<=0;
+            state<=HEADER; word_idx<=0; beat<=0; conv2<=0; two_channels<=0;
         end else case(state)
             HEADER: if(s_axis_tvalid) begin
-                addr<=0; pos<=0; high_pair<=0;
+                word_idx<=0; beat<=0;
                 conv2<=s_axis_tdata==2;
                 two_channels<=s_axis_tdata==1;
                 if(s_axis_tlast) state<=HEADER;
@@ -54,27 +56,16 @@ module axis_conv2d (
                 else state<=RX;
             end
             RX: if(s_axis_tvalid) begin
-                if(s_axis_tkeep!=8'hff || s_axis_tlast!=last_word)
-                    state<=s_axis_tlast ? HEADER : DROP;
-                else begin buffer<=s_axis_tdata; state<=WRITE; end
+                if(!packet_ok) state<=s_axis_tlast ? HEADER : DROP;
+                else if(last_word) state<=START;
+                else word_idx<=word_idx+1;
             end
             DROP: if(s_axis_tvalid && s_axis_tlast) state<=HEADER;
-            WRITE: begin
-                buffer<=buffer>>8;
-                addr<=addr+1;
-                if(addr==payload-1) state<=START;
-                else if(addr[2:0]==7) state<=RX;
-            end
             START: state<=WAIT_DONE;
-            WAIT_DONE: if(done) state<=READ;
-            READ: state<=TX; // synchronous BRAM read
+            WAIT_DONE: if(done) state<=TX;
             TX: if(m_axis_tready) begin
                 if(m_axis_tlast) state<=HEADER;
-                else begin
-                    high_pair<=!last_pair;
-                    if(last_pair) pos<=pos+1;
-                    state<=READ;
-                end
+                else beat<=fetch;
             end
             default: state<=HEADER;
         endcase

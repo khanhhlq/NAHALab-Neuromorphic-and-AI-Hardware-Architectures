@@ -15,22 +15,24 @@ module conv2d_accumulator(
     assign output_data = high_q ? result[127:64] : result[63:0];
     assign tile_done = &full;
 
-    // One bank per output channel. Read previous sum before valid_out.
+    // Doc truoc tong cua vi tri ke tiep trong luc ghi vi tri hien tai.
     genvar c;
     for(c=0; c<4; c=c+1) begin : bank
         (* ram_style="block" *) reg signed [31:0] ram [0:783];
-        reg signed [31:0] prev, dout;
+        reg signed [31:0] prev;
         reg [9:0] count;
         wire signed [31:0] psum = psum_out[32*c +: 32];
         wire write_en = valid_out[c] && !full[c] && !load && !rst;
+        wire [9:0] next_pos = count + write_en;
+        wire [9:0] read_addr = full[c] ? read_pos : (next_pos==784 ? 0 : next_pos);
         assign full[c] = count == (conv2 ? 100 : 784);
-        assign result[32*c +: 32] = dout;
+        assign result[32*c +: 32] = prev;
+
         always @(posedge clk) begin
             if(rst || load) count <= 0;
-            else if(write_en) count <= count+1;
+            else count <= next_pos;
             if(write_en) ram[count] <= first_tile ? psum : prev+psum;
-            else if(!full[c]) prev <= ram[count];
-            dout <= ram[read_pos];
+            prev <= ram[read_addr];
         end
     end
 endmodule

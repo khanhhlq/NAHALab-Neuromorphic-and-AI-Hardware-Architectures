@@ -9,8 +9,13 @@
 #include <time.h>
 #include <unistd.h>
 
-// Mode 0, 1: Conv1 (4 kênh, 2 kênh). Mode 2: mỗi nhóm 4 kênh Conv2.
 enum { CONV1_FIRST, CONV1_LAST, CONV2 };
+typedef struct { unsigned pixels, weights, side, lanes; } Conv;
+static const Conv config[] = {
+    [CONV1_FIRST] = {784,  100, 28, 4},
+    [CONV1_LAST]  = {784,  100, 28, 2},
+    [CONV2]       = {1176, 600, 10, 4}
+};
 enum {
     HEADER = 8,
     RX_OFFSET = HEADER + 6*14*14 + 150*4,  // Gói TX lớn nhất (Conv2)
@@ -21,10 +26,16 @@ enum {
 #define REG(offset) dma[(offset) / 4]
 
 static volatile uint32_t *dma;
-static volatile uint8_t *tx;
+static uint8_t *tx;
 static volatile int32_t *rx;
 static unsigned long base;
 static int buf_fd;
+
+static void fail(const char *message)
+{
+    fprintf(stderr, "%s\n", message);
+    exit(1);
+}
 
 static unsigned long read_value(const char *dir, const char *file)
 {
@@ -34,6 +45,13 @@ static unsigned long read_value(const char *dir, const char *file)
     if (!f || !fgets(value, sizeof value, f)) { perror(path); exit(1); }
     fclose(f);
     return strtoul(value, NULL, 0);
+}
+
+static int open_device(const char *path)
+{
+    int fd = open(path, O_RDWR | O_SYNC);
+    if (fd < 0) { perror(path); exit(1); }
+    return fd;
 }
 
 static void *map_device(int fd, size_t size)
@@ -61,14 +79,13 @@ static void open_uio(void)
             read_value(dir, "maps/map0/size") != MAP_SIZE) continue;
 
         snprintf(path, sizeof path, "/dev%s", strrchr(dir, '/'));
-        int fd = open(path, O_RDWR | O_SYNC);
-        if (fd < 0) { perror(path); exit(1); }
+        int fd = open_device(path);
         dma = map_device(fd, MAP_SIZE);
         close(fd);
         break;
     }
     globfree(&list);
-    if (!dma) { fprintf(stderr, "AXI_DMA UIO not found\n"); exit(1); }
+    if (!dma) fail("AXI_DMA UIO not found");
 }
 
 static void fpga_open(void)
@@ -76,23 +93,17 @@ static void fpga_open(void)
     open_uio();
     base = read_value(BUFFER, "phys_addr");
     if (!base || base % 8 || base > 0x40000000UL - BUFFER_BYTES ||
-        read_value(BUFFER, "size") < BUFFER_BYTES || read_value(BUFFER, "sync_mode") != 1) {
-        fprintf(stderr, "Invalid udmabuf0 address, size or sync_mode\n");
-        exit(1);
-    }
-    buf_fd = open("/dev/udmabuf0", O_RDWR | O_SYNC);
-    if (buf_fd < 0 || flock(buf_fd, LOCK_EX | LOCK_NB)) {
-        perror("udmabuf0");
-        exit(1);
-    }
+        read_value(BUFFER, "size") < BUFFER_BYTES || read_value(BUFFER, "sync_mode") != 1)
+        fail("Invalid udmabuf0 address, size or sync_mode");
+    buf_fd = open_device("/dev/udmabuf0");
+    if (flock(buf_fd, LOCK_EX | LOCK_NB)) fail("Cannot lock udmabuf0");
     tx = map_device(buf_fd, BUFFER_BYTES);
     rx = (volatile int32_t *)(tx + RX_OFFSET);
-    printf("TX=0x%08lx RX=0x%08lx\n", base, base + RX_OFFSET);
 }
 
 static void fpga_close(void)
 {
-    munmap((void *)tx, BUFFER_BYTES);
+    munmap(tx, BUFFER_BYTES);
     close(buf_fd);
     munmap((void *)dma, MAP_SIZE);
 }
@@ -100,7 +111,7 @@ static void fpga_close(void)
 static long long now_ms(void)
 {
     struct timespec t;
-    clock_gettime(CLOCK_MONOTONIC, &t);
+    if (clock_gettime(CLOCK_MONOTONIC, &t)) fail("Clock error");
     return 1000LL * t.tv_sec + t.tv_nsec / 1000000;
 }
 
@@ -114,41 +125,33 @@ static void dma_reset(void)
     REG(TX_CTRL) = RESET;  // Reset cả hai kênh.
     long long end = now_ms() + 1000;
     while (REG(TX_CTRL) & RESET)
-        if (now_ms() >= end) { fprintf(stderr, "Reset timeout\n"); exit(1); }
+        if (now_ms() >= end) fail("DMA reset timeout");
 }
 
-// IFMap theo CHW, trọng số theo W[K][4]. Kết quả rx theo vị trí, rồi đến kênh.
 static int dma_transfer(unsigned mode, const uint8_t *image, const int8_t *weights)
 {
     if (mode > CONV2 || !image || !weights) return 1;
+    const Conv *cfg = &config[mode];
+    unsigned size = HEADER + cfg->pixels + cfg->weights;
+    unsigned tx_bytes = (size + 7u) & ~7u;
+    unsigned rx_bytes = cfg->side * cfg->side * cfg->lanes * sizeof(*rx);
 
-    const unsigned pixels = mode == CONV2 ? 1176 : 784;
-    const unsigned count  = mode == CONV2 ? 600 : 100;
-    const unsigned tx_bytes = (HEADER + pixels + count + 7u) & ~7u;
-    const unsigned channels = mode == CONV1_LAST ? 2 : 4;
-    const unsigned rx_bytes = (mode == CONV2 ? 100 : 784) * channels * sizeof(int32_t);
+    memset(tx, 0, HEADER);
+    tx[0] = mode;
+    memcpy(tx + HEADER, image, cfg->pixels);
+    memcpy(tx + HEADER + cfg->pixels, weights, cfg->weights);
+    memset(tx + size, 0, tx_bytes - size);
 
-    // Header 64 bit little-endian. Conv1 cần thêm 4 byte 0 ở cuối gói.
-    unsigned i = 0;
-    tx[i++] = mode;
-    while (i < HEADER) tx[i++] = 0;
-    for (unsigned j = 0; j < pixels; j++) tx[i++] = image[j];
-    for (unsigned j = 0; j < count; j++) tx[i++] = (uint8_t)weights[j];
-    while (i < tx_bytes) tx[i++] = 0;
     dma_reset();
     __sync_synchronize();
-
-    // S2MM: chuẩn bị nhận vào DDR trước.
+    // Chuẩn bị kênh nhận trước khi phát.
     REG(RX_CTRL) = RUN;
     REG(RX_ADDR) = base + RX_OFFSET;
     REG(RX_LEN)  = rx_bytes;
-
-    // MM2S: phát dữ liệu từ DDR sang accelerator.
     REG(TX_CTRL) = RUN;
     REG(TX_ADDR) = base;
     REG(TX_LEN)  = tx_bytes;
 
-    // Chờ cả hai kênh hoàn tất, tối đa một giây.
     long long end = now_ms() + 1000;
     uint32_t send, recv;
     do {

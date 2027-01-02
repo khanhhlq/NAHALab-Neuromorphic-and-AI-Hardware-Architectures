@@ -3,8 +3,8 @@
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Sat Jan  2 19:31:19 2027
-# Process ID         : 16900
+# Start of session at: Sun Jan  3 02:22:27 2027
+# Process ID         : 2680
 # Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-11/labs/Lab-01-LeNet-5/Vivado/Vivado.runs/impl_1
 # Command line       : vivado.exe -log design_1_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source design_1_wrapper.tcl -notrace
 # Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-11/labs/Lab-01-LeNet-5/Vivado/Vivado.runs/impl_1/design_1_wrapper.vdi
@@ -17,8 +17,8 @@
 # CPU Physical cores : 8
 # CPU Logical cores  : 16
 # Host memory        : 14286 MB
-# Swap memory        : 18253 MB
-# Total Virtual      : 32540 MB
-# Available Virtual  : 8148 MB
+# Swap memory        : 19334 MB
+# Total Virtual      : 33620 MB
+# Available Virtual  : 3239 MB
 #-----------------------------------------------------------
 source design_1_wrapper.tcl -notrace
