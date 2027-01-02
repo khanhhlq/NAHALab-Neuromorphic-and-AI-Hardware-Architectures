@@ -15,7 +15,7 @@
                 linux,uio-name = "AXI_DMA";
 
                 assigned-clocks = <&clkc 15>;
-                assigned-clock-rates = <142857142>;
+                assigned-clock-rates = <50000000>;
 
                 status = "okay";
             };
