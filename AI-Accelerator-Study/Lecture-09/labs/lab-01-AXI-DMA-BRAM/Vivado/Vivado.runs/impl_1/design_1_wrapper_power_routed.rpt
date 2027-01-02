@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date             : Wed Dec 30 17:44:58 2026
+| Date             : Thu Dec 31 16:47:20 2026
 | Host             : KHANHLQ running 64-bit major release  (build 9200)
 | Command          : report_power -file design_1_wrapper_power_routed.rpt -pb design_1_wrapper_power_summary_routed.pb -rpx design_1_wrapper_power_routed.rpx
 | Design           : design_1_wrapper
@@ -33,7 +33,7 @@ Table of Contents
 | Total On-Chip Power (W)  | 1.817        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 1.601        |
+| Dynamic (W)              | 1.600        |
 | Device Static (W)        | 0.216        |
 | Effective TJA (C/W)      | 1.8          |
 | Max Ambient (C)          | 81.8         |
@@ -53,10 +53,10 @@ Table of Contents
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
 | Clocks                   |     0.019 |        3 |       --- |             --- |
-| Slice Logic              |     0.003 |     6803 |       --- |             --- |
-|   LUT as Logic           |     0.003 |     2250 |    218600 |            1.03 |
-|   CARRY4                 |    <0.001 |       72 |     54650 |            0.13 |
-|   Register               |    <0.001 |     3317 |    437200 |            0.76 |
+| Slice Logic              |     0.003 |     6822 |       --- |             --- |
+|   LUT as Logic           |     0.003 |     2260 |    218600 |            1.03 |
+|   CARRY4                 |    <0.001 |       73 |     54650 |            0.13 |
+|   Register               |    <0.001 |     3319 |    437200 |            0.76 |
 |   LUT as Distributed RAM |    <0.001 |       16 |     70400 |            0.02 |
 |   F7/F8 Muxes            |    <0.001 |        6 |    218600 |           <0.01 |
 |   LUT as Shift Register  |    <0.001 |       99 |     70400 |            0.14 |
@@ -75,7 +75,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.084 |       0.026 |      0.058 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.083 |       0.026 |      0.058 |       NA    | Unspecified | NA         |
 | Vccaux    |       1.800 |     0.040 |       0.000 |      0.040 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -151,8 +151,8 @@ Table of Contents
 +--------------------------+-----------+
 | Name                     | Power (W) |
 +--------------------------+-----------+
-| design_1_wrapper         |     1.601 |
-|   design_1_i             |     1.601 |
+| design_1_wrapper         |     1.600 |
+|   design_1_i             |     1.600 |
 |     axi_dma_0            |     0.014 |
 |       U0                 |     0.014 |
 |     axi_mem_intercon     |     0.004 |

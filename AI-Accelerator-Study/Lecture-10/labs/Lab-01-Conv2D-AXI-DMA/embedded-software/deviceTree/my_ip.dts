@@ -1,0 +1,24 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+    fragment@0 {
+        target-path = "/amba_pl";
+
+        __overlay__ {
+            #address-cells = <1>;
+            #size-cells = <1>;
+
+            axi-dma@40400000 {
+                compatible = "generic-uio";
+                reg = <0x40400000 0x10000>;
+                linux,uio-name = "AXI_DMA";
+
+                assigned-clocks = <&clkc 15>;
+                assigned-clock-rates = <142857142>;
+
+                status = "okay";
+            };
+        };
+    };
+};

@@ -57,6 +57,7 @@ if {$::dispatch::connected} {
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
+set_param bd.open.in_stealth_mode 1
 set_msg_config -id {HDL-1065} -limit 10000
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7z045ffg900-2
@@ -77,7 +78,7 @@ OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_verilog -library xil_defaultlib {
   D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/RTL/axis_bram.v
-  d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
+  D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v
 }
 add_files D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.srcs/sources_1/bd/design_1/design_1.bd
 set_property used_in_implementation false [get_files -all d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0.xdc]

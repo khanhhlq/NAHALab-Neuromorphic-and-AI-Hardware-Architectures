@@ -1,3 +1,4 @@
+#define _FILE_OFFSET_BITS 64
 #include <fcntl.h>
 #include <glob.h>
 #include <stdint.h>
@@ -64,9 +65,60 @@ static void open_uio(void)
     if (!dma) { fprintf(stderr, "AXI_DMA UIO not found\n"); exit(1); }
 }
 
+// Đồng hồ Linux dùng để hiệu chuẩn và giới hạn thời gian reset.
+static long long now_ns(void)
+{
+    struct timespec t;
+    if (clock_gettime(CLOCK_MONOTONIC_RAW, &t)) { perror("clock_gettime"); exit(1); }
+    return t.tv_sec * 1000000000LL + t.tv_nsec;
+}
+
+// Cortex-A9 Global Timer dùng chung với Linux. Chỉ đọc, không reset timer.
+#define GT_ADDR 0xF8F00200UL
+static void *gt_page;
+static size_t page_size;
+static const volatile uint32_t *gt;
+static double ns_per_tick;
+
+static uint64_t ticks(void)
+{
+    uint32_t hi, lo;
+    do {
+        hi = gt[1];
+        lo = gt[0];
+    } while (hi != gt[1]);
+    return ((uint64_t)hi << 32) | lo;
+}
+
+static void timer_open(void)
+{
+    int fd = open("/dev/mem", O_RDONLY | O_SYNC);
+    if (fd < 0) { perror("open /dev/mem"); exit(1); }
+    page_size = getpagesize();
+    size_t offset = GT_ADDR % page_size;
+    gt_page = mmap(NULL, page_size, PROT_READ, MAP_SHARED, fd, GT_ADDR - offset);
+    if (gt_page == MAP_FAILED) { perror("mmap ARM Global Timer"); exit(1); }
+    close(fd);
+    gt = (const volatile uint32_t *)((char *)gt_page + offset);
+
+    // Đo tần số thực một lần trước vòng lặp, độc lập với FCLK_CLK0.
+    long long ref = now_ns();
+    uint64_t start = ticks();
+    usleep(100000);
+    uint64_t count = ticks() - start;
+    long long ns = now_ns() - ref;
+    if (!(gt[2] & 1) || !count || ns < 50000000) {
+        fprintf(stderr, "ARM Global Timer stopped or calibration interrupted\n");
+        exit(1);
+    }
+    ns_per_tick = (double)ns / count;
+    printf("ARM Global Timer: %.3f MHz\n", 1000.0 / ns_per_tick);
+}
+
 static void fpga_open(void)
 {
     open_uio();
+    timer_open();
     base = read_value(BUFFER, "phys_addr");
     if (!base || base % 8 || base > 0x40000000UL - 2*N ||
         read_value(BUFFER, "size") < 2*N || read_value(BUFFER, "sync_mode") != 1) {
@@ -87,17 +139,8 @@ static void fpga_close(void)
 {
     munmap((void *)tx, 2*N);
     close(buf_fd);
+    munmap(gt_page, page_size);
     munmap((void *)dma, MAP_SIZE);
-}
-
-static long long now_ns(void)
-{
-    struct timespec t;
-    if (clock_gettime(CLOCK_MONOTONIC, &t) != 0) {
-        perror("clock_gettime");
-        exit(1);
-    }
-    return 1000000000LL * t.tv_sec + t.tv_nsec;
 }
 
 // PG021, Simple DMA. Các offset tính bằng byte.
@@ -109,12 +152,24 @@ enum { RUN=1, RESET=4, ERROR_MASK=0x70, DONE=0x1002 }; // IOC + Idle
 static void dma_reset(void)
 {
     REG(TX_CTRL) = RESET;
-    long long deadline = now_ns() + TIMEOUT_NS;
+    long long start = now_ns();
     while (REG(TX_CTRL) & RESET) {
-        if (now_ns() >= deadline) {
+        if (now_ns() - start >= TIMEOUT_NS) {
             fprintf(stderr, "Reset timeout\n");
             exit(1);
         }
+    }
+}
+
+// Chỉ kiểm tra thời gian sau mỗi 256 lần đọc trạng thái.
+static inline int wait_done(unsigned status, uint64_t start)
+{
+    for (unsigned poll = 1; ; poll++) {
+        uint32_t value = REG(status);
+        if (value & ERROR_MASK) return 0;
+        if ((value & DONE) == DONE) return 1;
+        if (poll % 256 == 0 && (poll >= 100000000U ||
+            (ticks() - start) * ns_per_tick >= TIMEOUT_NS)) return 0;
     }
 }
 
@@ -132,28 +187,20 @@ static long long dma_transfer(void)
     REG(TX_ADDR) = base;
     __sync_synchronize();
 
-    long long start = now_ns();
+    // Đo từ lúc kích hoạt TX đến khi cả hai kênh hoàn tất.
+    uint64_t start = ticks();
+    __sync_synchronize();
     REG(TX_LEN) = N;
 
-    for (unsigned poll = 1; ; poll++) {
-        uint32_t tx_status = REG(TX_STATUS);
-        uint32_t rx_status = REG(RX_STATUS);
-        if ((tx_status | rx_status) & ERROR_MASK) {
-            fprintf(stderr, "DMA error: MM2S=0x%x S2MM=0x%x\n", tx_status, rx_status);
-            break;
-        }
-        if ((tx_status & DONE) == DONE && (rx_status & DONE) == DONE) {
-            long long elapsed = now_ns() - start;
-            __sync_synchronize();
-            if (REG(RX_LEN) == N) return elapsed;
-            fprintf(stderr, "Unexpected RX length: %u\n", REG(RX_LEN));
-            break;
-        }
-        // Hạn chế gọi đồng hồ trong lúc chờ DMA.
-        if (poll % 256 == 0 && now_ns() - start >= TIMEOUT_NS) {
-            fprintf(stderr, "DMA timeout\n");
-            break;
-        }
+    if (!wait_done(TX_STATUS, start) || !wait_done(RX_STATUS, start)) {
+        fprintf(stderr, "DMA error or timeout: MM2S=0x%x S2MM=0x%x\n",
+                REG(TX_STATUS), REG(RX_STATUS));
+    } else {
+        __sync_synchronize();
+        uint64_t delta = ticks() - start;
+        uint32_t len = REG(RX_LEN);
+        if (len == N) return (long long)(delta * ns_per_tick + 0.5);
+        fprintf(stderr, "Unexpected RX length: %u\n", len);
     }
     dma_reset();
     return -1;

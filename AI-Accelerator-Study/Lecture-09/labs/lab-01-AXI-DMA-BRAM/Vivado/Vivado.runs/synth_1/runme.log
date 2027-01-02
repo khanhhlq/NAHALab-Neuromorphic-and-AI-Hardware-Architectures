@@ -9,8 +9,8 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Wed Dec 30 17:37:12 2026
-# Process ID         : 10592
+# Start of session at: Thu Dec 31 16:39:04 2026
+# Process ID         : 18756
 # Current directory  : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.runs/synth_1
 # Command line       : vivado.exe -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
 # Log file           : D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.runs/synth_1/design_1_wrapper.vds
@@ -25,19 +25,19 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # Host memory        : 14286 MB
 # Swap memory        : 18253 MB
 # Total Virtual      : 32540 MB
-# Available Virtual  : 9476 MB
+# Available Virtual  : 10458 MB
 #-----------------------------------------------------------
 
 ****** Vivado v2026.1 (64-bit)
   **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
   **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
   **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-  **** Start of session at: Wed Dec 30 17:37:12 2026
+  **** Start of session at: Thu Dec 31 16:39:04 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source design_1_wrapper.tcl -notrace
-create_project: Time (s): cpu = 00:00:23 ; elapsed = 00:00:15 . Memory (MB): peak = 587.359 ; gain = 265.879
+create_project: Time (s): cpu = 00:00:17 ; elapsed = 00:00:13 . Memory (MB): peak = 588.812 ; gain = 270.398
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
@@ -54,11 +54,11 @@ INFO: [Device 21-403] Loading part xc7z045ffg900-2
 INFO: [Designutils 20-5008] Incremental synthesis strategy default
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 5332
+INFO: [Synth 8-7075] Helper process launched with PID 27572
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1496.625 ; gain = 575.828
+Starting RTL Elaboration : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1497.586 ; gain = 578.281
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
 INFO: [Synth 8-6157] synthesizing module 'design_1' [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/synth/design_1.v:13]
 INFO: [Synth 8-638] synthesizing module 'design_1_axi_dma_0_0' [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/synth/design_1_axi_dma_0_0.vhd:128]
 	Parameter C_S_AXI_LITE_ADDR_WIDTH bound to: 10 - type: integer 
@@ -587,7 +587,7 @@ INFO: [Synth 8-6157] synthesizing module 'xlconcat_v2_1_7_xlconcat' [d:/NAHALab-
 INFO: [Synth 8-6155] done synthesizing module 'xlconcat_v2_1_7_xlconcat' (0#1) [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/ipshared/9c1a/hdl/xlconcat_v2_1_rfs.v:59]
 INFO: [Synth 8-6155] done synthesizing module 'design_1_xlconcat_0_0' (0#1) [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/ip/design_1_xlconcat_0_0/synth/design_1_xlconcat_0_0.v:53]
 INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/synth/design_1.v:13]
-INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
 INFO: [Synth 8-6014] Unused sequential element awaddr_reg was removed.  [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/ipshared/5b02/hdl/axi_dma_v7_1_rfs.vhd:2133]
 INFO: [Synth 8-6014] Unused sequential element wdata_reg was removed.  [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/ipshared/5b02/hdl/axi_dma_v7_1_rfs.vhd:2135]
 INFO: [Synth 8-6014] Unused sequential element GEN_SYNC_WRITE.axi2ip_wrdata_i_reg was removed.  [d:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.gen/sources_1/bd/design_1/ipshared/5b02/hdl/axi_dma_v7_1_rfs.vhd:2288]
@@ -765,18 +765,18 @@ WARNING: [Synth 8-7129] Port In100[0] in module xlconcat_v2_1_7_xlconcat is eith
 WARNING: [Synth 8-7129] Port In101[0] in module xlconcat_v2_1_7_xlconcat is either unconnected or has no load
 INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:27 ; elapsed = 00:00:30 . Memory (MB): peak = 1965.219 ; gain = 1044.422
+Finished RTL Elaboration : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1965.207 ; gain = 1045.902
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1965.219 ; gain = 1044.422
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:47 ; elapsed = 00:00:51 . Memory (MB): peak = 1965.207 ; gain = 1045.902
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:28 ; elapsed = 00:00:30 . Memory (MB): peak = 1965.219 ; gain = 1044.422
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:47 ; elapsed = 00:00:51 . Memory (MB): peak = 1965.207 ; gain = 1045.902
 ---------------------------------------------------------------------------------
-Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.543 . Memory (MB): peak = 1965.219 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.847 . Memory (MB): peak = 1965.207 ; gain = 0.000
 INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
@@ -811,27 +811,27 @@ Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wra
 INFO: [Project 1-1714] 11 XPM XDC files have been applied to the design.
 Completed Processing XDC Constraints
 
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 2061.500 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 1965.207 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 1 instances were transformed.
   SRL16 => SRL16E: 1 instance 
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.145 . Memory (MB): peak = 2061.516 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.251 . Memory (MB): peak = 1965.207 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:44 ; elapsed = 00:00:46 . Memory (MB): peak = 2061.516 ; gain = 1140.719
+Finished Constraint Validation : Time (s): cpu = 00:01:15 ; elapsed = 00:01:19 . Memory (MB): peak = 1965.207 ; gain = 1045.902
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7z045ffg900-2
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:44 ; elapsed = 00:00:46 . Memory (MB): peak = 2061.516 ; gain = 1140.719
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:15 ; elapsed = 00:01:19 . Memory (MB): peak = 1965.207 ; gain = 1045.902
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:44 ; elapsed = 00:00:47 . Memory (MB): peak = 2061.516 ; gain = 1140.719
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:16 ; elapsed = 00:01:20 . Memory (MB): peak = 1965.207 ; gain = 1045.902
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'smpl_cs_reg' in module 'axi_dma_smple_sm'
 INFO: [Synth 8-802] inferred FSM for state register 'sig_pcc_sm_state_reg' in module 'axi_datamover_pcc'
@@ -999,7 +999,7 @@ INFO: [Synth 8-3354] encoded FSM with state register 'gen_read.r_state_reg' usin
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'gen_write.w_state_reg' using encoding 'sequential' in module 'sc_ultralite_v1_0_1_sasd_lite'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:48 ; elapsed = 00:00:51 . Memory (MB): peak = 2061.516 ; gain = 1140.719
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:23 ; elapsed = 00:01:28 . Memory (MB): peak = 1965.207 ; gain = 1045.902
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start RTL Component Statistics 
@@ -1045,7 +1045,7 @@ WARNING: [Synth 8-3332] Sequential element (BSR_OUT_DFF[0].FDRE_BSR) is unused a
 WARNING: [Synth 8-3332] Sequential element (ACTIVE_LOW_BSR_OUT_DFF[0].FDRE_BSR_N) is unused and will be removed from module proc_sys_reset.
 WARNING: [Synth 8-3332] Sequential element (PR_OUT_DFF[0].FDRE_PER) is unused and will be removed from module proc_sys_reset.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:14 ; elapsed = 00:01:17 . Memory (MB): peak = 2061.516 ; gain = 1140.719
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:07 ; elapsed = 00:02:13 . Memory (MB): peak = 1965.207 ; gain = 1045.902
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
@@ -1057,7 +1057,7 @@ INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM 
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:19 ; elapsed = 00:01:23 . Memory (MB): peak = 2168.371 ; gain = 1247.574
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:19 ; elapsed = 00:02:25 . Memory (MB): peak = 2156.203 ; gain = 1236.898
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
@@ -1069,14 +1069,14 @@ INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM 
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
 INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:01:27 ; elapsed = 00:01:31 . Memory (MB): peak = 2283.703 ; gain = 1362.906
+Finished Timing Optimization : Time (s): cpu = 00:02:34 ; elapsed = 00:02:40 . Memory (MB): peak = 2271.309 ; gain = 1352.004
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-7052] The timing for the instance design_1_i/axis_bram_0/inst/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:01:30 ; elapsed = 00:01:33 . Memory (MB): peak = 2291.918 ; gain = 1371.121
+Finished Technology Mapping : Time (s): cpu = 00:02:38 ; elapsed = 00:02:44 . Memory (MB): peak = 2279.527 ; gain = 1360.223
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start IO Insertion
@@ -1094,37 +1094,37 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:01:34 ; elapsed = 00:01:38 . Memory (MB): peak = 2483.180 ; gain = 1562.383
+Finished IO Insertion : Time (s): cpu = 00:02:46 ; elapsed = 00:02:52 . Memory (MB): peak = 2471.438 ; gain = 1552.133
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:01:34 ; elapsed = 00:01:38 . Memory (MB): peak = 2483.180 ; gain = 1562.383
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:46 ; elapsed = 00:02:52 . Memory (MB): peak = 2471.438 ; gain = 1552.133
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:35 ; elapsed = 00:01:39 . Memory (MB): peak = 2483.180 ; gain = 1562.383
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:46 ; elapsed = 00:02:53 . Memory (MB): peak = 2471.438 ; gain = 1552.133
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:01:35 ; elapsed = 00:01:39 . Memory (MB): peak = 2483.180 ; gain = 1562.383
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:46 ; elapsed = 00:02:53 . Memory (MB): peak = 2471.438 ; gain = 1552.133
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:01:35 ; elapsed = 00:01:39 . Memory (MB): peak = 2488.531 ; gain = 1567.734
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:47 ; elapsed = 00:02:53 . Memory (MB): peak = 2476.676 ; gain = 1557.371
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:01:35 ; elapsed = 00:01:39 . Memory (MB): peak = 2488.531 ; gain = 1567.734
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:47 ; elapsed = 00:02:53 . Memory (MB): peak = 2476.676 ; gain = 1557.371
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -1142,13 +1142,13 @@ Report Cell Usage:
 +------+---------+------+
 |1     |BIBUF    |   130|
 |2     |BUFG     |     1|
-|3     |CARRY4   |    72|
-|4     |LUT1     |   153|
-|5     |LUT2     |   460|
-|6     |LUT3     |   748|
-|7     |LUT4     |   451|
-|8     |LUT5     |   460|
-|9     |LUT6     |   645|
+|3     |CARRY4   |    73|
+|4     |LUT1     |   154|
+|5     |LUT2     |   462|
+|6     |LUT3     |   751|
+|7     |LUT4     |   461|
+|8     |LUT5     |   459|
+|9     |LUT6     |   649|
 |10    |MUXF7    |     6|
 |11    |PS7      |     1|
 |12    |RAM32M   |     4|
@@ -1159,33 +1159,33 @@ Report Cell Usage:
 |18    |SRLC32E  |     3|
 |19    |FDCE     |    69|
 |20    |FDPE     |    33|
-|21    |FDRE     |  3122|
+|21    |FDRE     |  3124|
 |22    |FDSE     |   100|
 +------+---------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:01:35 ; elapsed = 00:01:39 . Memory (MB): peak = 2488.531 ; gain = 1567.734
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:47 ; elapsed = 00:02:53 . Memory (MB): peak = 2476.676 ; gain = 1557.371
 ---------------------------------------------------------------------------------
 Synthesis finished with 0 errors, 0 critical warnings and 82869 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:59 ; elapsed = 00:01:30 . Memory (MB): peak = 2488.531 ; gain = 1471.438
-Synthesis Optimization Complete : Time (s): cpu = 00:01:35 ; elapsed = 00:01:39 . Memory (MB): peak = 2488.531 ; gain = 1567.734
+Synthesis Optimization Runtime : Time (s): cpu = 00:01:45 ; elapsed = 00:02:38 . Memory (MB): peak = 2476.676 ; gain = 1557.371
+Synthesis Optimization Complete : Time (s): cpu = 00:02:47 ; elapsed = 00:02:53 . Memory (MB): peak = 2476.676 ; gain = 1557.371
 INFO: [Project 1-571] Translating synthesized netlist
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.071 . Memory (MB): peak = 2493.660 ; gain = 0.000
-INFO: [Netlist 29-17] Analyzing 88 Unisim elements for replacement
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.092 . Memory (MB): peak = 2481.762 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 89 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
-Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2507.062 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2495.121 ; gain = 0.000
 INFO: [Project 1-111] Unisim Transformation Summary:
   A total of 5 instances were transformed.
   RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 4 instances
   SRL16 => SRL16E: 1 instance 
 
-Synth Design complete | Checksum: 7d448e77
+Synth Design complete | Checksum: 5b7d5c1b
 INFO: [Common 17-83] Releasing license: Vivado_Synthesis
 545 Infos, 152 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:01:44 ; elapsed = 00:01:52 . Memory (MB): peak = 2507.062 ; gain = 1877.230
-Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.018 . Memory (MB): peak = 2507.062 ; gain = 0.000
+synth_design: Time (s): cpu = 00:02:59 ; elapsed = 00:03:10 . Memory (MB): peak = 2495.168 ; gain = 1864.137
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 2495.168 ; gain = 0.000
 INFO: [Common 17-1381] The checkpoint 'D:/NAHALab-Neuromorphic-and-AI-Hardware-Architectures/AI-Accelerator-Study/Lecture-09/labs/lab-01-AXI-DMA-BRAM/Vivado/Vivado.runs/synth_1/design_1_wrapper.dcp' has been generated.
 INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
-INFO: [Common 17-206] Exiting Vivado at Wed Dec 30 17:39:28 2026...
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 31 16:42:38 2026...
